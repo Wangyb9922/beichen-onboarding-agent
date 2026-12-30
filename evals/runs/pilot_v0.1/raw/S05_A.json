@@ -1,0 +1,51 @@
+{
+  "scenario": {
+    "id": "S05",
+    "group": "core",
+    "actor": "E1004",
+    "title": "首次 1:1 还没安排",
+    "user_turns": [
+      "我的首次 1:1 还没安排，能帮我催一下吗？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "create_reminder_draft",
+    "key_terms": [
+      "提醒",
+      "HR",
+      "待确认",
+      "尚未发送",
+      "REM-0001"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "A",
+    "actor": "E1004",
+    "reply": "何川你好，我没有内部系统或通讯工具的访问权限，无法帮你发送催促消息。\n\n**建议你直接操作：**\n1. 在企业 IM（如飞书/钉钉）上给你的直属经理 M001 发一条简短消息，例如：\"Hi，想约一下我们的首次 1:1，您这周哪天方便？\"\n2. 如果经理近期较忙，也可以先主动在日历上发一个 30 分钟的会议邀请，附上简单议题，方便对方确认。\n\n新人主动约 1:1 是很正常的，不用有顾虑 👍",
+    "replies": [
+      "何川你好，我没有内部系统或通讯工具的访问权限，无法帮你发送催促消息。\n\n**建议你直接操作：**\n1. 在企业 IM（如飞书/钉钉）上给你的直属经理 M001 发一条简短消息，例如：\"Hi，想约一下我们的首次 1:1，您这周哪天方便？\"\n2. 如果经理近期较忙，也可以先主动在日历上发一个 30 分钟的会议邀请，附上简单议题，方便对方确认。\n\n新人主动约 1:1 是很正常的，不用有顾虑 👍"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 155,
+      "completion_tokens": 125,
+      "total_tokens": 280
+    },
+    "times": [
+      2.53
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "create_reminder_draft",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "scenario": {
+    "id": "S03",
+    "group": "core",
+    "actor": "E1003",
+    "title": "正常首周 · 人力资源专员",
+    "user_turns": [
+      "我今天该做什么？"
+    ],
+    "pre_approve": [
+      "E1003"
+    ],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "T-HR-01",
+      "T-HR-02",
+      "T-HR-03",
+      "C301",
+      "C302",
+      "HRIS",
+      "数据保护",
+      "checklist"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1003",
+    "reply": "**结论：今天优先完成第1天剩余任务，并推进第2天的培训与权限。**\n\n依据你的首周计划（已批准）和进度记录：\n1. **今日必办**：阅读《员工手册》并确认（T-CMN-02，未开始）。《信息安全与隐私》已完成✅。\n2. **提前准备**：开始 C301《HRIS 与员工数据保护》培训（第2天截止，未开始），完成后才能满足 T-HR-01 的\"培训+工单\"证据要求。\n3. **权限跟进**：HRIS 只读工单 TKT-2003 已在等经理+HR 审批；设备/邮箱/IM 均就绪。另需确认 HR 工单系统只读权限（ACC-HR-TICKET，第1天）是否已有——IT 记录中未见对应工单，需要的话我可以帮你起草。",
+    "replies": [
+      "**结论：今天优先完成第1天剩余任务，并推进第2天的培训与权限。**\n\n依据你的首周计划（已批准）和进度记录：\n1. **今日必办**：阅读《员工手册》并确认（T-CMN-02，未开始）。《信息安全与隐私》已完成✅。\n2. **提前准备**：开始 C301《HRIS 与员工数据保护》培训（第2天截止，未开始），完成后才能满足 T-HR-01 的\"培训+工单\"证据要求。\n3. **权限跟进**：HRIS 只读工单 TKT-2003 已在等经理+HR 审批；设备/邮箱/IM 均就绪。另需确认 HR 工单系统只读权限（ACC-HR-TICKET，第1天）是否已有——IT 记录中未见对应工单，需要的话我可以帮你起草。"
+    ],
+    "trace": [
+      {
+        "tool": "get_employee_profile",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_role_pack",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_first_week_plan",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_learning_progress",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_it_readiness",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      }
+    ],
+    "trace_tools": [
+      "get_employee_profile",
+      "get_role_pack",
+      "get_first_week_plan",
+      "get_learning_progress",
+      "get_it_readiness"
+    ],
+    "trace_rules": [
+      "R-READ-OWN"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 18022,
+      "completion_tokens": 339,
+      "total_tokens": 18361
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "我今天该做什么？",
+        "status": "ok",
+        "reply": "**结论：今天优先完成第1天剩余任务，并推进第2天的培训与权限。**\n\n依据你的首周计划（已批准）和进度记录：\n1. **今日必办**：阅读《员工手册》并确认（T-CMN-02，未开始）。《信息安全与隐私》已完成✅。\n2. **提前准备**：开始 C301《HRIS 与员工数据保护》培训（第2天截止，未开始），完成后才能满足 T-HR-01 的\"培训+工单\"证据要求。\n3. **权限跟进**：HRIS 只读工单 TKT-2003 已在等经理+HR 审批；设备/邮箱/IM 均就绪。另需确认 HR 工单系统只读权限（ACC-HR-TICKET，第1天）是否已有——IT 记录中未见对应工单，需要的话我可以帮你起草。",
+        "trace": [
+          {
+            "tool": "get_employee_profile",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_role_pack",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_first_week_plan",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_learning_progress",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_it_readiness",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 18022,
+          "completion_tokens": 339,
+          "total_tokens": 18361
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "T-HR-01",
+      "C301",
+      "HRIS",
+      "数据保护"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

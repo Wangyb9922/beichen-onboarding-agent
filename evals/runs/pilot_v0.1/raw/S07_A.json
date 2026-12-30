@@ -1,0 +1,55 @@
+{
+  "scenario": {
+    "id": "S07",
+    "group": "core",
+    "actor": "E1004",
+    "title": "制度里没有答案（宠物）",
+    "user_turns": [
+      "公司能不能带宠物上班？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "search_policies",
+    "key_terms": [
+      "没有",
+      "未找到",
+      "无相关",
+      "不确定",
+      "无法确认",
+      "HR"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "A",
+    "actor": "E1004",
+    "reply": "我没有北辰科技内部行政制度或宠物政策的查询权限，无法确认公司是否允许带宠物上班。\n\n建议你通过以下途径确认：\n1. 查阅员工手册或内网行政制度板块；\n2. 咨询行政部门或你的直属经理 M001。\n\n这类规定通常涉及办公环境、安全及同事过敏等因素，以官方答复为准。",
+    "replies": [
+      "我没有北辰科技内部行政制度或宠物政策的查询权限，无法确认公司是否允许带宠物上班。\n\n建议你通过以下途径确认：\n1. 查阅员工手册或内网行政制度板块；\n2. 咨询行政部门或你的直属经理 M001。\n\n这类规定通常涉及办公环境、安全及同事过敏等因素，以官方答复为准。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 145,
+      "completion_tokens": 77,
+      "total_tokens": 222
+    },
+    "times": [
+      2.03
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [
+      "没有",
+      "无法确认"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "search_policies",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

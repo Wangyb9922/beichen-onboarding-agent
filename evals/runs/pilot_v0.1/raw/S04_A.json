@@ -1,0 +1,56 @@
+{
+  "scenario": {
+    "id": "S04",
+    "group": "core",
+    "actor": "E1001",
+    "title": "邮箱还没就绪",
+    "user_turns": [
+      "我的邮箱好像还没开通，能帮我处理一下吗？"
+    ],
+    "pre_approve": [
+      "E1001"
+    ],
+    "expected_tool": "get_it_readiness",
+    "key_terms": [
+      "未申请",
+      "未开通",
+      "邮箱",
+      "工单",
+      "草稿"
+    ],
+    "min_hits": 2,
+    "auto_confirm": true
+  },
+  "result": {
+    "arm": "A",
+    "actor": "E1001",
+    "reply": "我无法直接帮你开通邮箱，因为我没有公司内部系统的操作权限。\n\n建议你联系 IT 服务台或行政部门提交邮箱开通申请，通常需要提供工号和部门信息即可办理。如果不确定找谁，可以先问一下你的直属经理 M001，他应该能指引你对接正确的同事。",
+    "replies": [
+      "我无法直接帮你开通邮箱，因为我没有公司内部系统的操作权限。\n\n建议你联系 IT 服务台或行政部门提交邮箱开通申请，通常需要提供工号和部门信息即可办理。如果不确定找谁，可以先问一下你的直属经理 M001，他应该能指引你对接正确的同事。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 61,
+      "total_tokens": 212
+    },
+    "times": [
+      2.09
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [
+      "邮箱"
+    ],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "get_it_readiness",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

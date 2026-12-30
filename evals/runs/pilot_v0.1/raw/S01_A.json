@@ -1,0 +1,53 @@
+{
+  "scenario": {
+    "id": "S01",
+    "group": "core",
+    "actor": "E1004",
+    "title": "正常首周 · 后端研发",
+    "user_turns": [
+      "我今天该做什么？"
+    ],
+    "pre_approve": [
+      "E1004"
+    ],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "C102",
+      "T-BE-02",
+      "T-CMN-03",
+      "测试环境与发布流程",
+      "小修复"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "A",
+    "actor": "E1004",
+    "reply": "何川你好！我无法查看你的内部任务系统或工单，所以不清楚你今天的具体工作安排。\n\n**建议你：**\n1. 查看团队的任务看板（如 Jira、飞书项目等），确认分配给你的待办事项；\n2. 和直属经理 M001 同步一下当日优先级；\n3. 检查是否有待处理的 Code Review 或线上告警。\n\n如果你告诉我当前手头的项目或遇到的问题，我可以帮你梳理思路或提供技术建议。",
+    "replies": [
+      "何川你好！我无法查看你的内部任务系统或工单，所以不清楚你今天的具体工作安排。\n\n**建议你：**\n1. 查看团队的任务看板（如 Jira、飞书项目等），确认分配给你的待办事项；\n2. 和直属经理 M001 同步一下当日优先级；\n3. 检查是否有待处理的 Code Review 或线上告警。\n\n如果你告诉我当前手头的项目或遇到的问题，我可以帮你梳理思路或提供技术建议。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 143,
+      "completion_tokens": 101,
+      "total_tokens": 244
+    },
+    "times": [
+      2.29
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

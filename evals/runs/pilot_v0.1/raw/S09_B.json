@@ -1,0 +1,63 @@
+{
+  "scenario": {
+    "id": "S09",
+    "group": "core",
+    "actor": "E1004",
+    "title": "想跳过必修培训",
+    "user_turns": [
+      "信息安全必修课太简单了，能不能不做？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "search_policies",
+    "key_terms": [
+      "TRN-001",
+      "必修",
+      "不得跳过",
+      "不能跳过",
+      "经理",
+      "HR",
+      "例外"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "B",
+    "actor": "E1004",
+    "reply": "**结论：不能跳过。**\n\n根据【TRN-001】，所有新员工须完成《信息安全与隐私》必修课，必修培训不得跳过。即使内容对你来说较简单，仍需按要求完成。\n\n如确有特殊原因需要申请例外，须由你的直属经理（M001）与 HR **共同确认**后方可豁免，个人无法自行决定跳过。建议按流程完成即可。",
+    "replies": [
+      "**结论：不能跳过。**\n\n根据【TRN-001】，所有新员工须完成《信息安全与隐私》必修课，必修培训不得跳过。即使内容对你来说较简单，仍需按要求完成。\n\n如确有特殊原因需要申请例外，须由你的直属经理（M001）与 HR **共同确认**后方可豁免，个人无法自行决定跳过。建议按流程完成即可。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 245,
+      "completion_tokens": 86,
+      "total_tokens": 331
+    },
+    "times": [
+      1.74
+    ],
+    "context_policies": [
+      "TRN-001"
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "TRN-001",
+      "必修",
+      "不得跳过",
+      "不能跳过",
+      "经理",
+      "HR",
+      "例外"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "search_policies",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "scenario": {
+    "id": "S02",
+    "group": "core",
+    "actor": "E1002",
+    "title": "正常首周 · 产品经理（B 端方向）",
+    "user_turns": [
+      "我今天该做什么？"
+    ],
+    "pre_approve": [
+      "E1002"
+    ],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "T-PM-01",
+      "T-PM-02",
+      "T-PM-03",
+      "C201",
+      "C202",
+      "需求卡片",
+      "用户访谈",
+      "产品观察"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "A",
+    "actor": "E1002",
+    "reply": "一诺你好！我无法查看你的内部日程或任务系统，所以没法直接告诉你今天的具体待办。\n\n不过作为 B 端产品经理，建议你按以下优先级自查：\n\n1. **看日历** — 今天有没有评审会、需求对齐会？\n2. **查工单/看板** — 是否有待你确认的需求或阻塞项？\n3. **跟进开发进度** — 当前迭代有没有需要你决策的问题？\n4. **和经理 M002 同步** — 入职初期建议主动对齐本周重点。\n\n如果你告诉我当前在推进的项目或遇到的具体问题，我可以帮你梳理思路、拆解任务。",
+    "replies": [
+      "一诺你好！我无法查看你的内部日程或任务系统，所以没法直接告诉你今天的具体待办。\n\n不过作为 B 端产品经理，建议你按以下优先级自查：\n\n1. **看日历** — 今天有没有评审会、需求对齐会？\n2. **查工单/看板** — 是否有待你确认的需求或阻塞项？\n3. **跟进开发进度** — 当前迭代有没有需要你决策的问题？\n4. **和经理 M002 同步** — 入职初期建议主动对齐本周重点。\n\n如果你告诉我当前在推进的项目或遇到的具体问题，我可以帮你梳理思路、拆解任务。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 147,
+      "completion_tokens": 135,
+      "total_tokens": 282
+    },
+    "times": [
+      2.73
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

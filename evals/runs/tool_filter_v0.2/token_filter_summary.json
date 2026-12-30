@@ -1,0 +1,13 @@
+{
+  "note": "C-only re-run after role-based tool schema filtering; A/B unchanged; this is a cost experiment, not a repeatability sample.",
+  "original_pilot_C_input": 99092,
+  "filtered_C_input": 86258,
+  "input_reduction_pct": 13.0,
+  "original_pilot_C_output": 2723,
+  "filtered_C_output": 2325,
+  "original_C_total_tokens": 101815,
+  "filtered_C_total_tokens": 88583,
+  "old_PASS": 12,
+  "new_PASS": 11,
+  "scenarios": 12
+}

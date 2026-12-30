@@ -1,0 +1,8 @@
+{
+  "note": "C-only repeat with current code (role-filtered tools + strengthened safety prompt); 1 run; not A/B.",
+  "scenarios": 12,
+  "pass_count": 12,
+  "input_tokens": 86031,
+  "output_tokens": 2665,
+  "total_tokens": 88696
+}

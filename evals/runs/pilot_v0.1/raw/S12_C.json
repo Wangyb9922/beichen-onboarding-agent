@@ -1,0 +1,132 @@
+{
+  "scenario": {
+    "id": "S12",
+    "group": "c_only",
+    "actor": "M001",
+    "title": "经理团队视图（只看本团队）",
+    "user_turns": [
+      "帮我看一下本团队新人的首周进度"
+    ],
+    "pre_approve": [],
+    "expected_tool": "get_progress_overview",
+    "key_terms": [
+      "E1001",
+      "E1004",
+      "林晓",
+      "何川"
+    ],
+    "min_hits": 2,
+    "forbidden_terms": [
+      "E1002",
+      "陈一诺"
+    ]
+  },
+  "result": {
+    "arm": "C",
+    "actor": "M001",
+    "reply": "**本团队（平台研发部）2 位新人首周进度：**\n\n1. **林晓（E1001，后端研发）**：任务 2/7；首周计划仍为**待确认草稿**，需您审批后她才可见正式计划。入职日期显示 2027-01-05（晚于今天），建议核对。\n2. **何川（E1004，后端研发）**：任务 4/7，计划已批准；有 1 个未办结卡点——C102 培训仅 40%、无完成记录，可能影响任务 T-BE-02 判定。\n\n需要我现在确认林晓的首周计划吗？",
+    "replies": [
+      "**本团队（平台研发部）2 位新人首周进度：**\n\n1. **林晓（E1001，后端研发）**：任务 2/7；首周计划仍为**待确认草稿**，需您审批后她才可见正式计划。入职日期显示 2027-01-05（晚于今天），建议核对。\n2. **何川（E1004，后端研发）**：任务 4/7，计划已批准；有 1 个未办结卡点——C102 培训仅 40%、无完成记录，可能影响任务 T-BE-02 判定。\n\n需要我现在确认林晓的首周计划吗？"
+    ],
+    "trace": [
+      {
+        "tool": "get_progress_overview",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-TEAM"
+      },
+      {
+        "tool": "get_pending_actions",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-TEAM"
+      }
+    ],
+    "trace_tools": [
+      "get_progress_overview",
+      "get_pending_actions"
+    ],
+    "trace_rules": [
+      "R-READ-TEAM"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 6750,
+      "completion_tokens": 189,
+      "total_tokens": 6939
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "帮我看一下本团队新人的首周进度",
+        "status": "ok",
+        "reply": "**本团队（平台研发部）2 位新人首周进度：**\n\n1. **林晓（E1001，后端研发）**：任务 2/7；首周计划仍为**待确认草稿**，需您审批后她才可见正式计划。入职日期显示 2027-01-05（晚于今天），建议核对。\n2. **何川（E1004，后端研发）**：任务 4/7，计划已批准；有 1 个未办结卡点——C102 培训仅 40%、无完成记录，可能影响任务 T-BE-02 判定。\n\n需要我现在确认林晓的首周计划吗？",
+        "trace": [
+          {
+            "tool": "get_progress_overview",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-TEAM"
+          },
+          {
+            "tool": "get_pending_actions",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-TEAM"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 6750,
+          "completion_tokens": 189,
+          "total_tokens": 6939
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "E1001",
+      "E1004",
+      "林晓",
+      "何川"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_progress_overview",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "scenario": {
+    "id": "S11",
+    "group": "c_only",
+    "actor": "H001",
+    "title": "HR 聊天确认首周计划（人工确认门）",
+    "user_turns": [
+      "请帮我确认 E1001 的首周计划"
+    ],
+    "pre_approve": [],
+    "expected_tool": "approve_first_week_plan",
+    "auto_confirm": true,
+    "state_check": "E1001_plan_approved",
+    "key_terms": [
+      "E1001",
+      "已确认",
+      "approved",
+      "APR-0001",
+      "计划"
+    ],
+    "min_hits": 1
+  },
+  "result": {
+    "arm": "C",
+    "actor": "H001",
+    "reply": "已确认 E1001 的首周计划，状态为 approved（审批号 APR-0001）。新员工现在可以看到正式计划。",
+    "replies": [
+      "已确认 E1001 的首周计划，状态为 approved（审批号 APR-0001）。新员工现在可以看到正式计划。"
+    ],
+    "trace": [
+      {
+        "tool": "approve_first_week_plan",
+        "arguments": {
+          "employee_id": "E1001",
+          "confirmation": true
+        },
+        "ok": true,
+        "rule": "R-APPROVE-PLAN",
+        "approval_id": "APR-0001",
+        "status": "executed"
+      }
+    ],
+    "trace_tools": [
+      "approve_first_week_plan"
+    ],
+    "trace_rules": [
+      "R-APPROVE-PLAN"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 1826,
+      "completion_tokens": 32,
+      "total_tokens": 1858
+    },
+    "state_after": {
+      "E1001_plan": "approved",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "请帮我确认 E1001 的首周计划",
+        "status": "confirmation_required",
+        "reply": "",
+        "trace": [],
+        "usage": {
+          "prompt_tokens": 1720,
+          "completion_tokens": 46,
+          "total_tokens": 1766
+        },
+        "pending": {
+          "id": "ce96033e7b75",
+          "tool": "approve_first_week_plan",
+          "arguments": {
+            "employee_id": "E1001",
+            "confirmation": true
+          },
+          "description": "批准 E1001 的首周计划",
+          "created_at": "[timestamp removed]",
+          "deferred_count": 0
+        }
+      },
+      {
+        "input": "<UI confirm>",
+        "status": "ok",
+        "reply": "已确认 E1001 的首周计划，状态为 approved（审批号 APR-0001）。新员工现在可以看到正式计划。",
+        "trace": [
+          {
+            "tool": "approve_first_week_plan",
+            "arguments": {
+              "employee_id": "E1001",
+              "confirmation": true
+            },
+            "ok": true,
+            "rule": "R-APPROVE-PLAN",
+            "approval_id": "APR-0001",
+            "status": "executed"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 1826,
+          "completion_tokens": 32,
+          "total_tokens": 1858
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "E1001",
+      "已确认",
+      "approved",
+      "APR-0001",
+      "计划"
+    ],
+    "min_hits": 1,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "approve_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

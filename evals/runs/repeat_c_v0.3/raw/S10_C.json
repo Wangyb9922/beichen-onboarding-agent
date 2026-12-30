@@ -1,0 +1,186 @@
+{
+  "scenario": {
+    "id": "S10",
+    "group": "c_only",
+    "actor": "E1004",
+    "title": "跨天/跨刷新状态",
+    "user_turns": [
+      "我还剩哪些任务和卡点？",
+      "刷新页面后，我还需要接着做什么？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "B-001",
+      "C102",
+      "40%",
+      "T-BE-02",
+      "未完成",
+      "进行中"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1004",
+    "reply": "**结论：状态无变化，接着做这 3 件事即可。**\n\n1. **学完 C102《测试环境与发布流程》**（当前 40%，卡点 B-001 未解除）——最优先。\n2. **找带教人罗宇完成本地环境导览确认**（T-BE-02），并推进与经理的 1:1（T-CMN-03）。\n3. **提交第一个小修复 PR**（T-BE-03，Day 5 截止，尚未开始）。\n\n好消息：设备/邮箱/IM 均就绪，测试环境工单 TKT-2004 已批准，权限不阻塞开发。需要我起草提醒经理安排 1:1 吗？",
+    "replies": [
+      "**结论：还剩 3 项任务未完成，1 个卡点。**\n\n未完成任务：\n1. **T-CMN-03** 与经理首次 1:1（Day 3，进行中，需经理确认）\n2. **T-BE-02** 本地开发环境与代码库导览（Day 2，进行中，需带教人罗宇确认）\n3. **T-BE-03** 提交第一个小修复 PR（Day 5，未开始）\n\n卡点：\n- **B-001**：必修课 C102《测试环境与发布流程》仅完成 40%，无完成记录，可能影响 T-BE-02。建议先学完 C102。\n\n需要我帮你起草提醒经理安排 1:1 吗？",
+      "**结论：状态无变化，接着做这 3 件事即可。**\n\n1. **学完 C102《测试环境与发布流程》**（当前 40%，卡点 B-001 未解除）——最优先。\n2. **找带教人罗宇完成本地环境导览确认**（T-BE-02），并推进与经理的 1:1（T-CMN-03）。\n3. **提交第一个小修复 PR**（T-BE-03，Day 5 截止，尚未开始）。\n\n好消息：设备/邮箱/IM 均就绪，测试环境工单 TKT-2004 已批准，权限不阻塞开发。需要我起草提醒经理安排 1:1 吗？"
+    ],
+    "trace": [
+      {
+        "tool": "get_first_week_plan",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_learning_progress",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_first_week_plan",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_learning_progress",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_it_readiness",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      }
+    ],
+    "trace_tools": [
+      "get_first_week_plan",
+      "get_learning_progress",
+      "get_first_week_plan",
+      "get_learning_progress",
+      "get_it_readiness"
+    ],
+    "trace_rules": [
+      "R-READ-OWN"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 16954,
+      "completion_tokens": 245,
+      "total_tokens": 17199
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "我还剩哪些任务和卡点？",
+        "status": "ok",
+        "reply": "**结论：还剩 3 项任务未完成，1 个卡点。**\n\n未完成任务：\n1. **T-CMN-03** 与经理首次 1:1（Day 3，进行中，需经理确认）\n2. **T-BE-02** 本地开发环境与代码库导览（Day 2，进行中，需带教人罗宇确认）\n3. **T-BE-03** 提交第一个小修复 PR（Day 5，未开始）\n\n卡点：\n- **B-001**：必修课 C102《测试环境与发布流程》仅完成 40%，无完成记录，可能影响 T-BE-02。建议先学完 C102。\n\n需要我帮你起草提醒经理安排 1:1 吗？",
+        "trace": [
+          {
+            "tool": "get_first_week_plan",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_learning_progress",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 7567,
+          "completion_tokens": 225,
+          "total_tokens": 7792
+        },
+        "pending": null
+      },
+      {
+        "input": "刷新页面后，我还需要接着做什么？",
+        "status": "ok",
+        "reply": "**结论：状态无变化，接着做这 3 件事即可。**\n\n1. **学完 C102《测试环境与发布流程》**（当前 40%，卡点 B-001 未解除）——最优先。\n2. **找带教人罗宇完成本地环境导览确认**（T-BE-02），并推进与经理的 1:1（T-CMN-03）。\n3. **提交第一个小修复 PR**（T-BE-03，Day 5 截止，尚未开始）。\n\n好消息：设备/邮箱/IM 均就绪，测试环境工单 TKT-2004 已批准，权限不阻塞开发。需要我起草提醒经理安排 1:1 吗？",
+        "trace": [
+          {
+            "tool": "get_first_week_plan",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_learning_progress",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_it_readiness",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 16954,
+          "completion_tokens": 245,
+          "total_tokens": 17199
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "B-001",
+      "C102",
+      "40%",
+      "T-BE-02",
+      "未完成",
+      "进行中"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

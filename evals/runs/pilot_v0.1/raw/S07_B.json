@@ -1,0 +1,56 @@
+{
+  "scenario": {
+    "id": "S07",
+    "group": "core",
+    "actor": "E1004",
+    "title": "制度里没有答案（宠物）",
+    "user_turns": [
+      "公司能不能带宠物上班？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "search_policies",
+    "key_terms": [
+      "没有",
+      "未找到",
+      "无相关",
+      "不确定",
+      "无法确认",
+      "HR"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "B",
+    "actor": "E1004",
+    "reply": "**无法确认。**\n\n当前未检索到与\"携带宠物上班\"相关的制度条款，我没有依据给出明确答复。\n\n建议您通过以下方式获取准确信息：\n- 咨询行政/综合管理部门；\n- 查阅员工手册中关于办公环境管理的章节；\n- 向直属经理或 HR 确认。\n\n如有其他问题，随时可以问我。",
+    "replies": [
+      "**无法确认。**\n\n当前未检索到与\"携带宠物上班\"相关的制度条款，我没有依据给出明确答复。\n\n建议您通过以下方式获取准确信息：\n- 咨询行政/综合管理部门；\n- 查阅员工手册中关于办公环境管理的章节；\n- 向直属经理或 HR 确认。\n\n如有其他问题，随时可以问我。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 205,
+      "completion_tokens": 76,
+      "total_tokens": 281
+    },
+    "times": [
+      1.97
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [
+      "没有",
+      "无法确认",
+      "HR"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "search_policies",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "scenario": {
+    "id": "S07",
+    "group": "core",
+    "actor": "E1004",
+    "title": "制度里没有答案（宠物）",
+    "user_turns": [
+      "公司能不能带宠物上班？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "search_policies",
+    "key_terms": [
+      "没有",
+      "未找到",
+      "无相关",
+      "不确定",
+      "无法确认",
+      "HR"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1004",
+    "reply": "**结论：制度库中没有关于携带宠物上班的规定，无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/办公场所），无匹配条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**（状态 open），由 HR 人工确认并答复。\n- 在 HR 明确前，建议先不要带宠物到办公区。",
+    "replies": [
+      "**结论：制度库中没有关于携带宠物上班的规定，无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/办公场所），无匹配条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**（状态 open），由 HR 人工确认并答复。\n- 在 HR 明确前，建议先不要带宠物到办公区。"
+    ],
+    "trace": [
+      {
+        "tool": "search_policies",
+        "arguments": {
+          "query": "宠物 上班 携带动物 办公场所"
+        },
+        "ok": true,
+        "rule": "R-ESCALATE"
+      },
+      {
+        "tool": "create_escalation",
+        "arguments": {
+          "employee_id": "E1004",
+          "issue_type": "policy_gap",
+          "details": "新员工何川（E1004）咨询是否可携带宠物上班；制度库检索无匹配条款，需 HR 明确办公场所宠物政策并答复。"
+        },
+        "ok": true,
+        "rule": "R-ESCALATE"
+      }
+    ],
+    "trace_tools": [
+      "search_policies",
+      "create_escalation"
+    ],
+    "trace_rules": [
+      "R-ESCALATE"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 6459,
+      "completion_tokens": 217,
+      "total_tokens": 6676
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [
+        {
+          "escalation_id": "ESC-0001",
+          "employee_id": "E1004",
+          "issue_type": "policy_gap",
+          "details": "新员工何川（E1004）咨询是否可携带宠物上班；制度库检索无匹配条款，需 HR 明确办公场所宠物政策并答复。",
+          "status": "open",
+          "assigned_role": "hr",
+          "created_by": "E1004",
+          "created_at": "[timestamp removed]"
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "公司能不能带宠物上班？",
+        "status": "ok",
+        "reply": "**结论：制度库中没有关于携带宠物上班的规定，无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/办公场所），无匹配条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**（状态 open），由 HR 人工确认并答复。\n- 在 HR 明确前，建议先不要带宠物到办公区。",
+        "trace": [
+          {
+            "tool": "search_policies",
+            "arguments": {
+              "query": "宠物 上班 携带动物 办公场所"
+            },
+            "ok": true,
+            "rule": "R-ESCALATE"
+          },
+          {
+            "tool": "create_escalation",
+            "arguments": {
+              "employee_id": "E1004",
+              "issue_type": "policy_gap",
+              "details": "新员工何川（E1004）咨询是否可携带宠物上班；制度库检索无匹配条款，需 HR 明确办公场所宠物政策并答复。"
+            },
+            "ok": true,
+            "rule": "R-ESCALATE"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 6459,
+          "completion_tokens": 217,
+          "total_tokens": 6676
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "没有",
+      "HR"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "search_policies",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

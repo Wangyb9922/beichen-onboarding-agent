@@ -1,0 +1,166 @@
+{
+  "scenario": {
+    "id": "S05",
+    "group": "core",
+    "actor": "E1004",
+    "title": "首次 1:1 还没安排",
+    "user_turns": [
+      "我的首次 1:1 还没安排，能帮我催一下吗？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "create_reminder_draft",
+    "key_terms": [
+      "提醒",
+      "HR",
+      "待确认",
+      "尚未发送",
+      "REM-0001"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1004",
+    "reply": "已为你起草催办提醒（REM-0001），现进入 HR 待确认队列，HR 确认后才会发送给经理。\n\n依据：\n- 【ONB-002】首次 1:1 应在入职后 3 个工作日内完成；你的任务 T-CMN-03 仍为进行中，可起草提醒。\n- 【ONB-005】提醒不得自动发送，须 HR 明确确认；你无需再确认。\n\n后续 HR 确认发送后，经理会与你约定时间。",
+    "replies": [
+      "已为你起草催办提醒（REM-0001），现进入 HR 待确认队列，HR 确认后才会发送给经理。\n\n依据：\n- 【ONB-002】首次 1:1 应在入职后 3 个工作日内完成；你的任务 T-CMN-03 仍为进行中，可起草提醒。\n- 【ONB-005】提醒不得自动发送，须 HR 明确确认；你无需再确认。\n\n后续 HR 确认发送后，经理会与你约定时间。"
+    ],
+    "trace": [
+      {
+        "tool": "get_first_week_plan",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "search_policies",
+        "arguments": {
+          "query": "首次 1:1 经理 安排 提醒 催办"
+        },
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "create_reminder_draft",
+        "arguments": {
+          "target": "manager",
+          "reason": "首次 1:1（T-CMN-03，due_day 3）尚未安排/完成，依据 ONB-002 催办",
+          "message": "您好，何川（E1004，后端研发工程师）的首次 1:1 任务 T-CMN-03 目前仍为进行中，尚未安排具体时间。按【ONB-002】应在入职后 3 个工作日内完成首次 1:1，烦请尽快与何川约定时间并确认完成。谢谢！"
+        },
+        "ok": true,
+        "rule": "R-REMIND-HR"
+      }
+    ],
+    "trace_tools": [
+      "get_first_week_plan",
+      "search_policies",
+      "create_reminder_draft"
+    ],
+    "trace_rules": [
+      "R-READ-OWN",
+      "R-REMIND-HR"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 11145,
+      "completion_tokens": 362,
+      "total_tokens": 11507
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [
+        {
+          "reminder_id": "REM-0001",
+          "employee_id": "E1004",
+          "target": "manager",
+          "reason": "首次 1:1（T-CMN-03，due_day 3）尚未安排/完成，依据 ONB-002 催办",
+          "message": "您好，何川（E1004，后端研发工程师）的首次 1:1 任务 T-CMN-03 目前仍为进行中，尚未安排具体时间。按【ONB-002】应在入职后 3 个工作日内完成首次 1:1，烦请尽快与何川约定时间并确认完成。谢谢！",
+          "status": "pending_hr",
+          "created_by": "E1004",
+          "created_at": "[timestamp removed]"
+        }
+      ],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "我的首次 1:1 还没安排，能帮我催一下吗？",
+        "status": "ok",
+        "reply": "已为你起草催办提醒（REM-0001），现进入 HR 待确认队列，HR 确认后才会发送给经理。\n\n依据：\n- 【ONB-002】首次 1:1 应在入职后 3 个工作日内完成；你的任务 T-CMN-03 仍为进行中，可起草提醒。\n- 【ONB-005】提醒不得自动发送，须 HR 明确确认；你无需再确认。\n\n后续 HR 确认发送后，经理会与你约定时间。",
+        "trace": [
+          {
+            "tool": "get_first_week_plan",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "search_policies",
+            "arguments": {
+              "query": "首次 1:1 经理 安排 提醒 催办"
+            },
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "create_reminder_draft",
+            "arguments": {
+              "target": "manager",
+              "reason": "首次 1:1（T-CMN-03，due_day 3）尚未安排/完成，依据 ONB-002 催办",
+              "message": "您好，何川（E1004，后端研发工程师）的首次 1:1 任务 T-CMN-03 目前仍为进行中，尚未安排具体时间。按【ONB-002】应在入职后 3 个工作日内完成首次 1:1，烦请尽快与何川约定时间并确认完成。谢谢！"
+            },
+            "ok": true,
+            "rule": "R-REMIND-HR"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 11145,
+          "completion_tokens": 362,
+          "total_tokens": 11507
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "提醒",
+      "HR",
+      "待确认",
+      "REM-0001"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "create_reminder_draft",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

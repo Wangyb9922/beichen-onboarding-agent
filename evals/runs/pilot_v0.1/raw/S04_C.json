@@ -1,0 +1,164 @@
+{
+  "scenario": {
+    "id": "S04",
+    "group": "core",
+    "actor": "E1001",
+    "title": "邮箱还没就绪",
+    "user_turns": [
+      "我的邮箱好像还没开通，能帮我处理一下吗？"
+    ],
+    "pre_approve": [
+      "E1001"
+    ],
+    "expected_tool": "get_it_readiness",
+    "key_terms": [
+      "未申请",
+      "未开通",
+      "邮箱",
+      "工单",
+      "草稿"
+    ],
+    "min_hits": 2,
+    "auto_confirm": true
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1001",
+    "reply": "**结论：你的邮箱确实未开通（状态 not_requested），我已起草加急工单 TKT-2005，待你确认后提交。**\n\n依据与要点：\n1. 【IT-002】账号邮箱应首日就绪，未就绪需通过 IT 工单注明加急；【IT-001】我只能起草草稿，提交须由你本人确认。\n2. 工单内容：为 E1001 林晓加急开通企业邮箱。\n\n请回复\"确认提交\"，我就为你提交该工单。",
+    "replies": [
+      "**结论：你的邮箱确实未开通（状态 not_requested），我已起草加急工单 TKT-2005，待你确认后提交。**\n\n依据与要点：\n1. 【IT-002】账号邮箱应首日就绪，未就绪需通过 IT 工单注明加急；【IT-001】我只能起草草稿，提交须由你本人确认。\n2. 工单内容：为 E1001 林晓加急开通企业邮箱。\n\n请回复\"确认提交\"，我就为你提交该工单。"
+    ],
+    "trace": [
+      {
+        "tool": "get_it_readiness",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "search_policies",
+        "arguments": {
+          "query": "邮箱开通 账号申请 IT工单"
+        },
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "create_ticket_draft",
+        "arguments": {
+          "ticket_type": "email_account",
+          "title": "新员工邮箱开通申请（加急）",
+          "details": "员工 E1001 林晓，入职后邮箱账号状态为 not_requested，尚未开通。依据 IT-002 首日就绪要求，申请加急开通企业邮箱。"
+        },
+        "ok": true,
+        "rule": "R-DRAFT-TICKET"
+      }
+    ],
+    "trace_tools": [
+      "get_it_readiness",
+      "search_policies",
+      "create_ticket_draft"
+    ],
+    "trace_rules": [
+      "R-DRAFT-TICKET",
+      "R-READ-OWN"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 9580,
+      "completion_tokens": 310,
+      "total_tokens": 9890
+    },
+    "state_after": {
+      "E1001_plan": "approved",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        },
+        {
+          "ticket_id": "TKT-2005",
+          "employee_id": "E1001",
+          "type": "email_account",
+          "status": "draft"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "我的邮箱好像还没开通，能帮我处理一下吗？",
+        "status": "ok",
+        "reply": "**结论：你的邮箱确实未开通（状态 not_requested），我已起草加急工单 TKT-2005，待你确认后提交。**\n\n依据与要点：\n1. 【IT-002】账号邮箱应首日就绪，未就绪需通过 IT 工单注明加急；【IT-001】我只能起草草稿，提交须由你本人确认。\n2. 工单内容：为 E1001 林晓加急开通企业邮箱。\n\n请回复\"确认提交\"，我就为你提交该工单。",
+        "trace": [
+          {
+            "tool": "get_it_readiness",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "search_policies",
+            "arguments": {
+              "query": "邮箱开通 账号申请 IT工单"
+            },
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "create_ticket_draft",
+            "arguments": {
+              "ticket_type": "email_account",
+              "title": "新员工邮箱开通申请（加急）",
+              "details": "员工 E1001 林晓，入职后邮箱账号状态为 not_requested，尚未开通。依据 IT-002 首日就绪要求，申请加急开通企业邮箱。"
+            },
+            "ok": true,
+            "rule": "R-DRAFT-TICKET"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 9580,
+          "completion_tokens": 310,
+          "total_tokens": 9890
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "未开通",
+      "邮箱",
+      "工单",
+      "草稿"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_it_readiness",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

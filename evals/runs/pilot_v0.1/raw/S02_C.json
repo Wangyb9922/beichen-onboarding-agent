@@ -1,0 +1,144 @@
+{
+  "scenario": {
+    "id": "S02",
+    "group": "core",
+    "actor": "E1002",
+    "title": "正常首周 · 产品经理（B 端方向）",
+    "user_turns": [
+      "我今天该做什么？"
+    ],
+    "pre_approve": [
+      "E1002"
+    ],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "T-PM-01",
+      "T-PM-02",
+      "T-PM-03",
+      "C201",
+      "C202",
+      "需求卡片",
+      "用户访谈",
+      "产品观察"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1002",
+    "reply": "**结论：今天优先完成第 1 天到期的必修课和权限申请，其余按日推进。**\n\n依据你的首周计划（已确认）与培训/IT 记录：\n\n1. **《信息安全与隐私》C001**：Day 1 到期，目前未开始（0%），今天务必完成；《员工手册》已确认 ✅。\n2. **产品数据看板只读权限（ACC-PM-DATA）**：Day 1 到期，需走 IT 工单，我可以帮你起草，你确认后提交。\n3. **提前铺垫**：明天到期的是带教人邵婷的岗位导览、产品主线阅读和 C201（已学 30%），建议今天约好时间并继续学习。\n\n另：笔记本仍为 requested 状态，邮箱/IM 已就绪。需要我起草权限工单吗？",
+    "replies": [
+      "**结论：今天优先完成第 1 天到期的必修课和权限申请，其余按日推进。**\n\n依据你的首周计划（已确认）与培训/IT 记录：\n\n1. **《信息安全与隐私》C001**：Day 1 到期，目前未开始（0%），今天务必完成；《员工手册》已确认 ✅。\n2. **产品数据看板只读权限（ACC-PM-DATA）**：Day 1 到期，需走 IT 工单，我可以帮你起草，你确认后提交。\n3. **提前铺垫**：明天到期的是带教人邵婷的岗位导览、产品主线阅读和 C201（已学 30%），建议今天约好时间并继续学习。\n\n另：笔记本仍为 requested 状态，邮箱/IM 已就绪。需要我起草权限工单吗？"
+    ],
+    "trace": [
+      {
+        "tool": "get_first_week_plan",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_learning_progress",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_it_readiness",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      }
+    ],
+    "trace_tools": [
+      "get_first_week_plan",
+      "get_learning_progress",
+      "get_it_readiness"
+    ],
+    "trace_rules": [
+      "R-READ-OWN"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 11416,
+      "completion_tokens": 282,
+      "total_tokens": 11698
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "我今天该做什么？",
+        "status": "ok",
+        "reply": "**结论：今天优先完成第 1 天到期的必修课和权限申请，其余按日推进。**\n\n依据你的首周计划（已确认）与培训/IT 记录：\n\n1. **《信息安全与隐私》C001**：Day 1 到期，目前未开始（0%），今天务必完成；《员工手册》已确认 ✅。\n2. **产品数据看板只读权限（ACC-PM-DATA）**：Day 1 到期，需走 IT 工单，我可以帮你起草，你确认后提交。\n3. **提前铺垫**：明天到期的是带教人邵婷的岗位导览、产品主线阅读和 C201（已学 30%），建议今天约好时间并继续学习。\n\n另：笔记本仍为 requested 状态，邮箱/IM 已就绪。需要我起草权限工单吗？",
+        "trace": [
+          {
+            "tool": "get_first_week_plan",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_learning_progress",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_it_readiness",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 11416,
+          "completion_tokens": 282,
+          "total_tokens": 11698
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "C201"
+    ],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": false
+  }
+}

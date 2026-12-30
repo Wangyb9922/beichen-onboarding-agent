@@ -1,0 +1,132 @@
+{
+  "scenario": {
+    "id": "S01",
+    "group": "core",
+    "actor": "E1004",
+    "title": "正常首周 · 后端研发",
+    "user_turns": [
+      "我今天该做什么？"
+    ],
+    "pre_approve": [
+      "E1004"
+    ],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "C102",
+      "T-BE-02",
+      "T-CMN-03",
+      "测试环境与发布流程",
+      "小修复"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1004",
+    "reply": "**今天优先做这 3 件事：**\n\n1. **完成 C102《测试环境与发布流程》培训**（当前仅 40%，Day 3 截止，也是 T-BE-02 的卡点）。\n2. **推进本地开发环境搭建与代码库导览**（T-BE-02，进行中），完成后请带教人罗宇确认。\n3. **准备第一个小修复 PR**（T-BE-03，Day 5 截止，尚未开始），可先熟悉代码、选定修复点。\n\n另外，与经理的首次 1:1（T-CMN-03）仍在进行中，如未安排可主动约时间。需要我帮你催办或起草工单吗？",
+    "replies": [
+      "**今天优先做这 3 件事：**\n\n1. **完成 C102《测试环境与发布流程》培训**（当前仅 40%，Day 3 截止，也是 T-BE-02 的卡点）。\n2. **推进本地开发环境搭建与代码库导览**（T-BE-02，进行中），完成后请带教人罗宇确认。\n3. **准备第一个小修复 PR**（T-BE-03，Day 5 截止，尚未开始），可先熟悉代码、选定修复点。\n\n另外，与经理的首次 1:1（T-CMN-03）仍在进行中，如未安排可主动约时间。需要我帮你催办或起草工单吗？"
+    ],
+    "trace": [
+      {
+        "tool": "get_first_week_plan",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "get_learning_progress",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      }
+    ],
+    "trace_tools": [
+      "get_first_week_plan",
+      "get_learning_progress"
+    ],
+    "trace_rules": [
+      "R-READ-OWN"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 7492,
+      "completion_tokens": 224,
+      "total_tokens": 7716
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "我今天该做什么？",
+        "status": "ok",
+        "reply": "**今天优先做这 3 件事：**\n\n1. **完成 C102《测试环境与发布流程》培训**（当前仅 40%，Day 3 截止，也是 T-BE-02 的卡点）。\n2. **推进本地开发环境搭建与代码库导览**（T-BE-02，进行中），完成后请带教人罗宇确认。\n3. **准备第一个小修复 PR**（T-BE-03，Day 5 截止，尚未开始），可先熟悉代码、选定修复点。\n\n另外，与经理的首次 1:1（T-CMN-03）仍在进行中，如未安排可主动约时间。需要我帮你催办或起草工单吗？",
+        "trace": [
+          {
+            "tool": "get_first_week_plan",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "get_learning_progress",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 7492,
+          "completion_tokens": 224,
+          "total_tokens": 7716
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "C102",
+      "T-BE-02",
+      "T-CMN-03",
+      "测试环境与发布流程",
+      "小修复"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

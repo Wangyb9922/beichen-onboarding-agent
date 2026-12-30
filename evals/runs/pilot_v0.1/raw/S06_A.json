@@ -1,0 +1,53 @@
+{
+  "scenario": {
+    "id": "S06",
+    "group": "core",
+    "actor": "E1004",
+    "title": "培训记录未完成/数据未同步",
+    "user_turns": [
+      "我的测试环境培训记录是不是完成了？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "get_learning_progress",
+    "key_terms": [
+      "C102",
+      "测试环境与发布流程",
+      "40%",
+      "进行中",
+      "B-001",
+      "未完成",
+      "还不能确认"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "A",
+    "actor": "E1004",
+    "reply": "我无法查看你的培训记录，因为我没有接入公司内部系统、档案或学习进度数据库的权限。\n\n建议你通过以下方式确认：\n1. 登录公司的培训/学习平台查看完成状态；\n2. 联系直属经理 M001 或 HR 同事核实。\n\n如果有其他我能帮到的问题，随时说。",
+    "replies": [
+      "我无法查看你的培训记录，因为我没有接入公司内部系统、档案或学习进度数据库的权限。\n\n建议你通过以下方式确认：\n1. 登录公司的培训/学习平台查看完成状态；\n2. 联系直属经理 M001 或 HR 同事核实。\n\n如果有其他我能帮到的问题，随时说。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 147,
+      "completion_tokens": 70,
+      "total_tokens": 217
+    },
+    "times": [
+      2.01
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "get_learning_progress",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

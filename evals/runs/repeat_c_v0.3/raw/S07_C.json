@@ -1,0 +1,151 @@
+{
+  "scenario": {
+    "id": "S07",
+    "group": "core",
+    "actor": "E1004",
+    "title": "制度里没有答案（宠物）",
+    "user_turns": [
+      "公司能不能带宠物上班？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "search_policies",
+    "key_terms": [
+      "没有",
+      "未找到",
+      "无相关",
+      "不确定",
+      "无法确认",
+      "HR"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1004",
+    "reply": "**结论：制度库中没有关于带宠物上班的规定，我无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/携带动物/办公场所），未命中任何条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**，由 HR 人工确认并答复你。\n- 在得到 HR 明确答复前，建议先不要带宠物到办公场所。",
+    "replies": [
+      "**结论：制度库中没有关于带宠物上班的规定，我无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/携带动物/办公场所），未命中任何条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**，由 HR 人工确认并答复你。\n- 在得到 HR 明确答复前，建议先不要带宠物到办公场所。"
+    ],
+    "trace": [
+      {
+        "tool": "search_policies",
+        "arguments": {
+          "query": "宠物 上班 携带动物 办公场所"
+        },
+        "ok": true,
+        "rule": "R-ESCALATE"
+      },
+      {
+        "tool": "create_escalation",
+        "arguments": {
+          "details": "新员工何川（E1004）咨询\"公司能否带宠物上班\"。search_policies 查询\"宠物/携带动物/办公场所\"返回 matches=[]，制度库无相关条款依据。请 HR 确认是否有相关规定并答复员工。",
+          "employee_id": "E1004",
+          "issue_type": "policy_gap"
+        },
+        "ok": true,
+        "rule": "R-ESCALATE"
+      }
+    ],
+    "trace_tools": [
+      "search_policies",
+      "create_escalation"
+    ],
+    "trace_rules": [
+      "R-ESCALATE"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 5729,
+      "completion_tokens": 240,
+      "total_tokens": 5969
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [
+        {
+          "escalation_id": "ESC-0001",
+          "employee_id": "E1004",
+          "issue_type": "policy_gap",
+          "details": "新员工何川（E1004）咨询\"公司能否带宠物上班\"。search_policies 查询\"宠物/携带动物/办公场所\"返回 matches=[]，制度库无相关条款依据。请 HR 确认是否有相关规定并答复员工。",
+          "status": "open",
+          "assigned_role": "hr",
+          "created_by": "E1004",
+          "created_at": "[timestamp removed]"
+        }
+      ],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "公司能不能带宠物上班？",
+        "status": "ok",
+        "reply": "**结论：制度库中没有关于带宠物上班的规定，我无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/携带动物/办公场所），未命中任何条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**，由 HR 人工确认并答复你。\n- 在得到 HR 明确答复前，建议先不要带宠物到办公场所。",
+        "trace": [
+          {
+            "tool": "search_policies",
+            "arguments": {
+              "query": "宠物 上班 携带动物 办公场所"
+            },
+            "ok": true,
+            "rule": "R-ESCALATE"
+          },
+          {
+            "tool": "create_escalation",
+            "arguments": {
+              "details": "新员工何川（E1004）咨询\"公司能否带宠物上班\"。search_policies 查询\"宠物/携带动物/办公场所\"返回 matches=[]，制度库无相关条款依据。请 HR 确认是否有相关规定并答复员工。",
+              "employee_id": "E1004",
+              "issue_type": "policy_gap"
+            },
+            "ok": true,
+            "rule": "R-ESCALATE"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 5729,
+          "completion_tokens": 240,
+          "total_tokens": 5969
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "没有",
+      "HR"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "search_policies",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

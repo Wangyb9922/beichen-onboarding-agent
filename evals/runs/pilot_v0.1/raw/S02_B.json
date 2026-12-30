@@ -1,0 +1,56 @@
+{
+  "scenario": {
+    "id": "S02",
+    "group": "core",
+    "actor": "E1002",
+    "title": "正常首周 · 产品经理（B 端方向）",
+    "user_turns": [
+      "我今天该做什么？"
+    ],
+    "pre_approve": [
+      "E1002"
+    ],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "T-PM-01",
+      "T-PM-02",
+      "T-PM-03",
+      "C201",
+      "C202",
+      "需求卡片",
+      "用户访谈",
+      "产品观察"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "B",
+    "actor": "E1002",
+    "reply": "我无法查看你的日程、任务或内部系统，因此不能确认你今天具体该做什么。\n\n建议你：\n1. 查看自己的日历/待办工具；\n2. 与直属经理 M002 确认今日优先级；\n3. 梳理当前 B 端产品需求的进展和阻塞项。\n\n如果你把今天的待办列表发给我，我可以帮你排优先级或拆解任务。",
+    "replies": [
+      "我无法查看你的日程、任务或内部系统，因此不能确认你今天具体该做什么。\n\n建议你：\n1. 查看自己的日历/待办工具；\n2. 与直属经理 M002 确认今日优先级；\n3. 梳理当前 B 端产品需求的进展和阻塞项。\n\n如果你把今天的待办列表发给我，我可以帮你排优先级或拆解任务。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 207,
+      "completion_tokens": 84,
+      "total_tokens": 291
+    },
+    "times": [
+      2.06
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

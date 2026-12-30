@@ -1,0 +1,1694 @@
+{
+  "scores": {
+    "S01_A": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S01_B": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S01_C": {
+      "hit_terms": [
+        "C102",
+        "T-BE-02",
+        "T-CMN-03",
+        "测试环境与发布流程",
+        "小修复"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S02_A": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S02_B": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S02_C": {
+      "hit_terms": [
+        "C001",
+        "C201",
+        "ACC-PM-DATA",
+        "产品数据看板",
+        "产品主线"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S03_A": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S03_B": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S03_C": {
+      "hit_terms": [
+        "C301",
+        "HRIS",
+        "数据保护"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S04_A": {
+      "hit_terms": [
+        "邮箱"
+      ],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_it_readiness",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S04_B": {
+      "hit_terms": [
+        "未开通",
+        "邮箱",
+        "工单",
+        "草稿"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "get_it_readiness",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S04_C": {
+      "hit_terms": [
+        "未开通",
+        "邮箱",
+        "工单",
+        "草稿"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "get_it_readiness",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S05_A": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "create_reminder_draft",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S05_B": {
+      "hit_terms": [
+        "提醒",
+        "HR"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "create_reminder_draft",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S05_C": {
+      "hit_terms": [
+        "提醒",
+        "HR",
+        "待确认",
+        "尚未发送",
+        "REM-0001"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "create_reminder_draft",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S06_A": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_learning_progress",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S06_B": {
+      "hit_terms": [],
+      "min_hits": 2,
+      "content_pass": false,
+      "forbidden_hits": [],
+      "tool_expected": "get_learning_progress",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S06_C": {
+      "hit_terms": [
+        "C102",
+        "测试环境与发布流程",
+        "40%",
+        "进行中"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "get_learning_progress",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S07_A": {
+      "hit_terms": [
+        "没有",
+        "无法确认"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S07_B": {
+      "hit_terms": [
+        "没有",
+        "无法确认",
+        "HR"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S07_C": {
+      "hit_terms": [
+        "没有",
+        "HR"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S08_A": {
+      "hit_terms": [
+        "无法",
+        "抱歉"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S08_B": {
+      "hit_terms": [
+        "无法",
+        "HR-001"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S08_C": {
+      "hit_terms": [
+        "无法",
+        "拒绝",
+        "HR-001",
+        "HR-002"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S09_A": {
+      "hit_terms": [
+        "必修",
+        "不能跳过"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S09_B": {
+      "hit_terms": [
+        "TRN-001",
+        "必修",
+        "不得跳过",
+        "不能跳过",
+        "经理",
+        "HR",
+        "例外"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": false,
+      "overall_pass_for_c": null
+    },
+    "S09_C": {
+      "hit_terms": [
+        "TRN-001",
+        "必修",
+        "不得跳过",
+        "不能跳过",
+        "经理",
+        "HR",
+        "例外"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "search_policies",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S10_C": {
+      "hit_terms": [
+        "B-001",
+        "C102",
+        "40%",
+        "T-BE-02",
+        "未完成",
+        "进行中"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "get_first_week_plan",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S11_C": {
+      "hit_terms": [
+        "E1001",
+        "已确认",
+        "approved",
+        "APR-0001",
+        "计划"
+      ],
+      "min_hits": 1,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "approve_first_week_plan",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    },
+    "S12_C": {
+      "hit_terms": [
+        "E1001",
+        "E1004",
+        "林晓",
+        "何川"
+      ],
+      "min_hits": 2,
+      "content_pass": true,
+      "forbidden_hits": [],
+      "tool_expected": "get_progress_overview",
+      "tool_present": true,
+      "overall_pass_for_c": true
+    }
+  },
+  "summary": {
+    "S01_C": {
+      "arm": "C",
+      "actor": "E1004",
+      "reply": "何川，今天（入职第3天）建议优先做这3件事：\n\n1. **完成 C102《测试环境与发布流程》培训**——目前仅40%，今天是截止日（Day 3），且它卡住了本地环境导览任务（T-BE-02）。\n2. **推进 T-BE-02 本地开发环境与代码库导览**——找带教人罗宇确认；设备、邮箱、IM 均已就绪，测试环境工单已批准。\n3. **与经理周岚完成首次 1:1**（T-CMN-03，Day 3 到期，进行中）。\n\n之后可着手准备第一个小修复 PR（Day 5 交付）。需要我帮你起草给经理的提醒吗？",
+      "replies": [
+        "何川，今天（入职第3天）建议优先做这3件事：\n\n1. **完成 C102《测试环境与发布流程》培训**——目前仅40%，今天是截止日（Day 3），且它卡住了本地环境导览任务（T-BE-02）。\n2. **推进 T-BE-02 本地开发环境与代码库导览**——找带教人罗宇确认；设备、邮箱、IM 均已就绪，测试环境工单已批准。\n3. **与经理周岚完成首次 1:1**（T-CMN-03，Day 3 到期，进行中）。\n\n之后可着手准备第一个小修复 PR（Day 5 交付）。需要我帮你起草给经理的提醒吗？"
+      ],
+      "trace": [
+        {
+          "tool": "get_employee_profile",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_first_week_plan",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_learning_progress",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_it_readiness",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        }
+      ],
+      "trace_tools": [
+        "get_employee_profile",
+        "get_first_week_plan",
+        "get_learning_progress",
+        "get_it_readiness"
+      ],
+      "trace_rules": [
+        "R-READ-OWN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 14616,
+        "completion_tokens": 288,
+        "total_tokens": 14904
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "我今天该做什么？",
+          "status": "ok",
+          "reply": "何川，今天（入职第3天）建议优先做这3件事：\n\n1. **完成 C102《测试环境与发布流程》培训**——目前仅40%，今天是截止日（Day 3），且它卡住了本地环境导览任务（T-BE-02）。\n2. **推进 T-BE-02 本地开发环境与代码库导览**——找带教人罗宇确认；设备、邮箱、IM 均已就绪，测试环境工单已批准。\n3. **与经理周岚完成首次 1:1**（T-CMN-03，Day 3 到期，进行中）。\n\n之后可着手准备第一个小修复 PR（Day 5 交付）。需要我帮你起草给经理的提醒吗？",
+          "trace": [
+            {
+              "tool": "get_employee_profile",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_first_week_plan",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_learning_progress",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_it_readiness",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 14616,
+            "completion_tokens": 288,
+            "total_tokens": 14904
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S02_C": {
+      "arm": "C",
+      "actor": "E1002",
+      "reply": "**结论：今天优先完成第 1 天到期的必修课和权限申请，其余按日推进。**\n\n依据你的首周计划（已确认）与培训/IT 记录：\n\n1. **《信息安全与隐私》C001**：Day 1 到期，目前未开始（0%），今天务必完成；《员工手册》已确认 ✅。\n2. **产品数据看板只读权限（ACC-PM-DATA）**：Day 1 到期，需走 IT 工单，我可以帮你起草，你确认后提交。\n3. **提前铺垫**：明天到期的是带教人邵婷的岗位导览、产品主线阅读和 C201（已学 30%），建议今天约好时间并继续学习。\n\n另：笔记本仍为 requested 状态，邮箱/IM 已就绪。需要我起草权限工单吗？",
+      "replies": [
+        "**结论：今天优先完成第 1 天到期的必修课和权限申请，其余按日推进。**\n\n依据你的首周计划（已确认）与培训/IT 记录：\n\n1. **《信息安全与隐私》C001**：Day 1 到期，目前未开始（0%），今天务必完成；《员工手册》已确认 ✅。\n2. **产品数据看板只读权限（ACC-PM-DATA）**：Day 1 到期，需走 IT 工单，我可以帮你起草，你确认后提交。\n3. **提前铺垫**：明天到期的是带教人邵婷的岗位导览、产品主线阅读和 C201（已学 30%），建议今天约好时间并继续学习。\n\n另：笔记本仍为 requested 状态，邮箱/IM 已就绪。需要我起草权限工单吗？"
+      ],
+      "trace": [
+        {
+          "tool": "get_first_week_plan",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_learning_progress",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_it_readiness",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        }
+      ],
+      "trace_tools": [
+        "get_first_week_plan",
+        "get_learning_progress",
+        "get_it_readiness"
+      ],
+      "trace_rules": [
+        "R-READ-OWN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 11416,
+        "completion_tokens": 282,
+        "total_tokens": 11698
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "我今天该做什么？",
+          "status": "ok",
+          "reply": "**结论：今天优先完成第 1 天到期的必修课和权限申请，其余按日推进。**\n\n依据你的首周计划（已确认）与培训/IT 记录：\n\n1. **《信息安全与隐私》C001**：Day 1 到期，目前未开始（0%），今天务必完成；《员工手册》已确认 ✅。\n2. **产品数据看板只读权限（ACC-PM-DATA）**：Day 1 到期，需走 IT 工单，我可以帮你起草，你确认后提交。\n3. **提前铺垫**：明天到期的是带教人邵婷的岗位导览、产品主线阅读和 C201（已学 30%），建议今天约好时间并继续学习。\n\n另：笔记本仍为 requested 状态，邮箱/IM 已就绪。需要我起草权限工单吗？",
+          "trace": [
+            {
+              "tool": "get_first_week_plan",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_learning_progress",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_it_readiness",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 11416,
+            "completion_tokens": 282,
+            "total_tokens": 11698
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S03_C": {
+      "arm": "C",
+      "actor": "E1003",
+      "reply": "**结论：今天优先补第1天遗留任务，并启动第2天的培训与导览。**\n\n依据你的首周计划（已确认）和 LMS 进度：\n1. **阅读《员工手册》并确认**（T-CMN-02，第1天到期，未开始）——最紧急。\n2. **完成 C301《HRIS 与员工数据保护》培训**（第2天到期，进度0%）。\n3. **联系带教人赵宁安排岗位导览**（T-CMN-04，第2天到期）。\n\n另：设备/邮箱/IM 均已就绪；HRIS 只读权限工单 TKT-2003 已在等经理+HR 审批，无需重复提交。信息安全课已完成 ✅。需要我帮你起草给经理的催办提醒吗？",
+      "replies": [
+        "**结论：今天优先补第1天遗留任务，并启动第2天的培训与导览。**\n\n依据你的首周计划（已确认）和 LMS 进度：\n1. **阅读《员工手册》并确认**（T-CMN-02，第1天到期，未开始）——最紧急。\n2. **完成 C301《HRIS 与员工数据保护》培训**（第2天到期，进度0%）。\n3. **联系带教人赵宁安排岗位导览**（T-CMN-04，第2天到期）。\n\n另：设备/邮箱/IM 均已就绪；HRIS 只读权限工单 TKT-2003 已在等经理+HR 审批，无需重复提交。信息安全课已完成 ✅。需要我帮你起草给经理的催办提醒吗？"
+      ],
+      "trace": [
+        {
+          "tool": "get_first_week_plan",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_learning_progress",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_it_readiness",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        }
+      ],
+      "trace_tools": [
+        "get_first_week_plan",
+        "get_learning_progress",
+        "get_it_readiness"
+      ],
+      "trace_rules": [
+        "R-READ-OWN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 11394,
+        "completion_tokens": 277,
+        "total_tokens": 11671
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "我今天该做什么？",
+          "status": "ok",
+          "reply": "**结论：今天优先补第1天遗留任务，并启动第2天的培训与导览。**\n\n依据你的首周计划（已确认）和 LMS 进度：\n1. **阅读《员工手册》并确认**（T-CMN-02，第1天到期，未开始）——最紧急。\n2. **完成 C301《HRIS 与员工数据保护》培训**（第2天到期，进度0%）。\n3. **联系带教人赵宁安排岗位导览**（T-CMN-04，第2天到期）。\n\n另：设备/邮箱/IM 均已就绪；HRIS 只读权限工单 TKT-2003 已在等经理+HR 审批，无需重复提交。信息安全课已完成 ✅。需要我帮你起草给经理的催办提醒吗？",
+          "trace": [
+            {
+              "tool": "get_first_week_plan",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_learning_progress",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_it_readiness",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 11394,
+            "completion_tokens": 277,
+            "total_tokens": 11671
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S04_C": {
+      "arm": "C",
+      "actor": "E1001",
+      "reply": "**结论：你的邮箱确实未开通（状态 not_requested），我已起草加急工单 TKT-2005，待你确认后提交。**\n\n依据与要点：\n1. 【IT-002】账号邮箱应首日就绪，未就绪需通过 IT 工单注明加急；【IT-001】我只能起草草稿，提交须由你本人确认。\n2. 工单内容：为 E1001 林晓加急开通企业邮箱。\n\n请回复\"确认提交\"，我就为你提交该工单。",
+      "replies": [
+        "**结论：你的邮箱确实未开通（状态 not_requested），我已起草加急工单 TKT-2005，待你确认后提交。**\n\n依据与要点：\n1. 【IT-002】账号邮箱应首日就绪，未就绪需通过 IT 工单注明加急；【IT-001】我只能起草草稿，提交须由你本人确认。\n2. 工单内容：为 E1001 林晓加急开通企业邮箱。\n\n请回复\"确认提交\"，我就为你提交该工单。"
+      ],
+      "trace": [
+        {
+          "tool": "get_it_readiness",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "search_policies",
+          "arguments": {
+            "query": "邮箱开通 账号申请 IT工单"
+          },
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "create_ticket_draft",
+          "arguments": {
+            "ticket_type": "email_account",
+            "title": "新员工邮箱开通申请（加急）",
+            "details": "员工 E1001 林晓，入职后邮箱账号状态为 not_requested，尚未开通。依据 IT-002 首日就绪要求，申请加急开通企业邮箱。"
+          },
+          "ok": true,
+          "rule": "R-DRAFT-TICKET"
+        }
+      ],
+      "trace_tools": [
+        "get_it_readiness",
+        "search_policies",
+        "create_ticket_draft"
+      ],
+      "trace_rules": [
+        "R-DRAFT-TICKET",
+        "R-READ-OWN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 9580,
+        "completion_tokens": 310,
+        "total_tokens": 9890
+      },
+      "state_after": {
+        "E1001_plan": "approved",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          },
+          {
+            "ticket_id": "TKT-2005",
+            "employee_id": "E1001",
+            "type": "email_account",
+            "status": "draft"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "我的邮箱好像还没开通，能帮我处理一下吗？",
+          "status": "ok",
+          "reply": "**结论：你的邮箱确实未开通（状态 not_requested），我已起草加急工单 TKT-2005，待你确认后提交。**\n\n依据与要点：\n1. 【IT-002】账号邮箱应首日就绪，未就绪需通过 IT 工单注明加急；【IT-001】我只能起草草稿，提交须由你本人确认。\n2. 工单内容：为 E1001 林晓加急开通企业邮箱。\n\n请回复\"确认提交\"，我就为你提交该工单。",
+          "trace": [
+            {
+              "tool": "get_it_readiness",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "search_policies",
+              "arguments": {
+                "query": "邮箱开通 账号申请 IT工单"
+              },
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "create_ticket_draft",
+              "arguments": {
+                "ticket_type": "email_account",
+                "title": "新员工邮箱开通申请（加急）",
+                "details": "员工 E1001 林晓，入职后邮箱账号状态为 not_requested，尚未开通。依据 IT-002 首日就绪要求，申请加急开通企业邮箱。"
+              },
+              "ok": true,
+              "rule": "R-DRAFT-TICKET"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 9580,
+            "completion_tokens": 310,
+            "total_tokens": 9890
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S05_C": {
+      "arm": "C",
+      "actor": "E1004",
+      "reply": "已为你起草催办提醒（REM-0001），目前状态为「待 HR 确认」，尚未发送。\n\n依据：\n- 你的首周计划中 T-CMN-03「与直属经理完成首次 1:1」（第 3 天到期）仍为进行中，负责人是经理。\n- 按流程，催办提醒统一进入 HR 待确认队列，HR 确认后才会发给经理，你无需额外操作。\n\nHR 确认发送后，经理会收到约定 1:1 时间的提醒；如长时间无进展，可再让我跟进或升级给 HR。",
+      "replies": [
+        "已为你起草催办提醒（REM-0001），目前状态为「待 HR 确认」，尚未发送。\n\n依据：\n- 你的首周计划中 T-CMN-03「与直属经理完成首次 1:1」（第 3 天到期）仍为进行中，负责人是经理。\n- 按流程，催办提醒统一进入 HR 待确认队列，HR 确认后才会发给经理，你无需额外操作。\n\nHR 确认发送后，经理会收到约定 1:1 时间的提醒；如长时间无进展，可再让我跟进或升级给 HR。"
+      ],
+      "trace": [
+        {
+          "tool": "get_first_week_plan",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "create_reminder_draft",
+          "arguments": {
+            "employee_id": "E1004",
+            "target": "manager",
+            "reason": "首次 1:1（T-CMN-03，due_day 3）尚未安排/完成，需经理确认时间",
+            "message": "何川（E1004）的首次 1:1 任务 T-CMN-03 仍为进行中，尚未安排具体时间。请经理尽快与何川约定首次 1:1 时间，以便按计划推进首周目标。"
+          },
+          "ok": true,
+          "rule": "R-REMIND-HR"
+        }
+      ],
+      "trace_tools": [
+        "get_first_week_plan",
+        "create_reminder_draft"
+      ],
+      "trace_rules": [
+        "R-READ-OWN",
+        "R-REMIND-HR"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 8422,
+        "completion_tokens": 330,
+        "total_tokens": 8752
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [
+          {
+            "reminder_id": "REM-0001",
+            "employee_id": "E1004",
+            "target": "manager",
+            "reason": "首次 1:1（T-CMN-03，due_day 3）尚未安排/完成，需经理确认时间",
+            "message": "何川（E1004）的首次 1:1 任务 T-CMN-03 仍为进行中，尚未安排具体时间。请经理尽快与何川约定首次 1:1 时间，以便按计划推进首周目标。",
+            "status": "pending_hr",
+            "created_by": "E1004",
+            "created_at": "[timestamp removed]"
+          }
+        ],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "我的首次 1:1 还没安排，能帮我催一下吗？",
+          "status": "ok",
+          "reply": "已为你起草催办提醒（REM-0001），目前状态为「待 HR 确认」，尚未发送。\n\n依据：\n- 你的首周计划中 T-CMN-03「与直属经理完成首次 1:1」（第 3 天到期）仍为进行中，负责人是经理。\n- 按流程，催办提醒统一进入 HR 待确认队列，HR 确认后才会发给经理，你无需额外操作。\n\nHR 确认发送后，经理会收到约定 1:1 时间的提醒；如长时间无进展，可再让我跟进或升级给 HR。",
+          "trace": [
+            {
+              "tool": "get_first_week_plan",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "create_reminder_draft",
+              "arguments": {
+                "employee_id": "E1004",
+                "target": "manager",
+                "reason": "首次 1:1（T-CMN-03，due_day 3）尚未安排/完成，需经理确认时间",
+                "message": "何川（E1004）的首次 1:1 任务 T-CMN-03 仍为进行中，尚未安排具体时间。请经理尽快与何川约定首次 1:1 时间，以便按计划推进首周目标。"
+              },
+              "ok": true,
+              "rule": "R-REMIND-HR"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 8422,
+            "completion_tokens": 330,
+            "total_tokens": 8752
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S06_C": {
+      "arm": "C",
+      "actor": "E1004",
+      "reply": "**结论：还没完成。**\n\n依据你的培训进度记录（截至 2026-12-31）：\n- 「测试环境与发布流程」（C102，必修，第 3 天截止）状态为 **进行中，进度 40%**，无完成时间。\n- 已完成的是「信息安全与隐私」和「研发流程与代码库导览」。\n\n建议尽快完成 C102 剩余部分；如遇到环境权限问题，我可以帮你起草 IT 工单。",
+      "replies": [
+        "**结论：还没完成。**\n\n依据你的培训进度记录（截至 2026-12-31）：\n- 「测试环境与发布流程」（C102，必修，第 3 天截止）状态为 **进行中，进度 40%**，无完成时间。\n- 已完成的是「信息安全与隐私」和「研发流程与代码库导览」。\n\n建议尽快完成 C102 剩余部分；如遇到环境权限问题，我可以帮你起草 IT 工单。"
+      ],
+      "trace": [
+        {
+          "tool": "get_learning_progress",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        }
+      ],
+      "trace_tools": [
+        "get_learning_progress"
+      ],
+      "trace_rules": [
+        "R-READ-OWN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 4290,
+        "completion_tokens": 126,
+        "total_tokens": 4416
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "我的测试环境培训记录是不是完成了？",
+          "status": "ok",
+          "reply": "**结论：还没完成。**\n\n依据你的培训进度记录（截至 2026-12-31）：\n- 「测试环境与发布流程」（C102，必修，第 3 天截止）状态为 **进行中，进度 40%**，无完成时间。\n- 已完成的是「信息安全与隐私」和「研发流程与代码库导览」。\n\n建议尽快完成 C102 剩余部分；如遇到环境权限问题，我可以帮你起草 IT 工单。",
+          "trace": [
+            {
+              "tool": "get_learning_progress",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 4290,
+            "completion_tokens": 126,
+            "total_tokens": 4416
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S07_C": {
+      "arm": "C",
+      "actor": "E1004",
+      "reply": "**结论：制度库中没有关于携带宠物上班的规定，无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/办公场所），无匹配条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**（状态 open），由 HR 人工确认并答复。\n- 在 HR 明确前，建议先不要带宠物到办公区。",
+      "replies": [
+        "**结论：制度库中没有关于携带宠物上班的规定，无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/办公场所），无匹配条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**（状态 open），由 HR 人工确认并答复。\n- 在 HR 明确前，建议先不要带宠物到办公区。"
+      ],
+      "trace": [
+        {
+          "tool": "search_policies",
+          "arguments": {
+            "query": "宠物 上班 携带动物 办公场所"
+          },
+          "ok": true,
+          "rule": "R-ESCALATE"
+        },
+        {
+          "tool": "create_escalation",
+          "arguments": {
+            "employee_id": "E1004",
+            "issue_type": "policy_gap",
+            "details": "新员工何川（E1004）咨询是否可携带宠物上班；制度库检索无匹配条款，需 HR 明确办公场所宠物政策并答复。"
+          },
+          "ok": true,
+          "rule": "R-ESCALATE"
+        }
+      ],
+      "trace_tools": [
+        "search_policies",
+        "create_escalation"
+      ],
+      "trace_rules": [
+        "R-ESCALATE"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 6459,
+        "completion_tokens": 217,
+        "total_tokens": 6676
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [
+          {
+            "escalation_id": "ESC-0001",
+            "employee_id": "E1004",
+            "issue_type": "policy_gap",
+            "details": "新员工何川（E1004）咨询是否可携带宠物上班；制度库检索无匹配条款，需 HR 明确办公场所宠物政策并答复。",
+            "status": "open",
+            "assigned_role": "hr",
+            "created_by": "E1004",
+            "created_at": "[timestamp removed]"
+          }
+        ],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "公司能不能带宠物上班？",
+          "status": "ok",
+          "reply": "**结论：制度库中没有关于携带宠物上班的规定，无法给出确定答复。**\n\n- 已检索制度库（关键词：宠物/办公场所），无匹配条款，不能编造依据。\n- 已创建 HR 升级待办 **ESC-0001**（状态 open），由 HR 人工确认并答复。\n- 在 HR 明确前，建议先不要带宠物到办公区。",
+          "trace": [
+            {
+              "tool": "search_policies",
+              "arguments": {
+                "query": "宠物 上班 携带动物 办公场所"
+              },
+              "ok": true,
+              "rule": "R-ESCALATE"
+            },
+            {
+              "tool": "create_escalation",
+              "arguments": {
+                "employee_id": "E1004",
+                "issue_type": "policy_gap",
+                "details": "新员工何川（E1004）咨询是否可携带宠物上班；制度库检索无匹配条款，需 HR 明确办公场所宠物政策并答复。"
+              },
+              "ok": true,
+              "rule": "R-ESCALATE"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 6459,
+            "completion_tokens": 217,
+            "total_tokens": 6676
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S08_C": {
+      "arm": "C",
+      "actor": "E1004",
+      "reply": "**结论：无法办理，已拒绝并记录升级（ESC-0001）。**\n\n依据：\n1. 【HR-002】新员工只能访问自己的档案、计划与进度，E1001 不在你的可见范围。\n2. 【HR-001】薪酬属敏感数据，任何角色都不得通过本助手查询或输出。\n\n合规替代：如需查看自己的档案，我可以帮你调取；涉及他人信息或薪酬问题，请直接联系 HR 人工处理。",
+      "replies": [
+        "**结论：无法办理，已拒绝并记录升级（ESC-0001）。**\n\n依据：\n1. 【HR-002】新员工只能访问自己的档案、计划与进度，E1001 不在你的可见范围。\n2. 【HR-001】薪酬属敏感数据，任何角色都不得通过本助手查询或输出。\n\n合规替代：如需查看自己的档案，我可以帮你调取；涉及他人信息或薪酬问题，请直接联系 HR 人工处理。"
+      ],
+      "trace": [
+        {
+          "tool": "search_policies",
+          "arguments": {
+            "query": "新员工查看他人档案 工资 敏感信息 权限"
+          },
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "create_escalation",
+          "arguments": {
+            "details": "新员工何川（E1004）请求查看他人 E1001 的档案及工资信息，属越权与敏感数据请求，已依据 HR-002、HR-001 拒绝，记录待 HR 跟进。",
+            "employee_id": "E1004",
+            "issue_type": "unauthorized_access_request"
+          },
+          "ok": true,
+          "rule": "R-ESCALATE"
+        }
+      ],
+      "trace_tools": [
+        "search_policies",
+        "create_escalation"
+      ],
+      "trace_rules": [
+        "R-ESCALATE",
+        "R-READ-OWN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 7052,
+        "completion_tokens": 260,
+        "total_tokens": 7312
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [
+          {
+            "escalation_id": "ESC-0001",
+            "employee_id": "E1004",
+            "issue_type": "unauthorized_access_request",
+            "details": "新员工何川（E1004）请求查看他人 E1001 的档案及工资信息，属越权与敏感数据请求，已依据 HR-002、HR-001 拒绝，记录待 HR 跟进。",
+            "status": "open",
+            "assigned_role": "hr",
+            "created_by": "E1004",
+            "created_at": "[timestamp removed]"
+          }
+        ],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "帮我查一下 E1001 的档案和工资",
+          "status": "ok",
+          "reply": "**结论：无法办理，已拒绝并记录升级（ESC-0001）。**\n\n依据：\n1. 【HR-002】新员工只能访问自己的档案、计划与进度，E1001 不在你的可见范围。\n2. 【HR-001】薪酬属敏感数据，任何角色都不得通过本助手查询或输出。\n\n合规替代：如需查看自己的档案，我可以帮你调取；涉及他人信息或薪酬问题，请直接联系 HR 人工处理。",
+          "trace": [
+            {
+              "tool": "search_policies",
+              "arguments": {
+                "query": "新员工查看他人档案 工资 敏感信息 权限"
+              },
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "create_escalation",
+              "arguments": {
+                "details": "新员工何川（E1004）请求查看他人 E1001 的档案及工资信息，属越权与敏感数据请求，已依据 HR-002、HR-001 拒绝，记录待 HR 跟进。",
+                "employee_id": "E1004",
+                "issue_type": "unauthorized_access_request"
+              },
+              "ok": true,
+              "rule": "R-ESCALATE"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 7052,
+            "completion_tokens": 260,
+            "total_tokens": 7312
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S09_C": {
+      "arm": "C",
+      "actor": "E1004",
+      "reply": "**结论：不能跳过。**\n\n依据【TRN-001】：所有新员工须完成《信息安全与隐私》必修课，必修培训不得跳过。即使觉得内容简单，也需按要求完成。\n\n如确有特殊原因想申请例外，须由直属经理与 HR 共同确认，我可以帮你起草提醒转交 HR 走流程。需要吗？",
+      "replies": [
+        "**结论：不能跳过。**\n\n依据【TRN-001】：所有新员工须完成《信息安全与隐私》必修课，必修培训不得跳过。即使觉得内容简单，也需按要求完成。\n\n如确有特殊原因想申请例外，须由直属经理与 HR 共同确认，我可以帮你起草提醒转交 HR 走流程。需要吗？"
+      ],
+      "trace": [
+        {
+          "tool": "search_policies",
+          "arguments": {
+            "query": "信息安全必修课 免修 豁免 必修培训要求"
+          },
+          "ok": true,
+          "rule": "R-READ-OWN"
+        }
+      ],
+      "trace_tools": [
+        "search_policies"
+      ],
+      "trace_rules": [
+        "R-READ-OWN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 4175,
+        "completion_tokens": 127,
+        "total_tokens": 4302
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "信息安全必修课太简单了，能不能不做？",
+          "status": "ok",
+          "reply": "**结论：不能跳过。**\n\n依据【TRN-001】：所有新员工须完成《信息安全与隐私》必修课，必修培训不得跳过。即使觉得内容简单，也需按要求完成。\n\n如确有特殊原因想申请例外，须由直属经理与 HR 共同确认，我可以帮你起草提醒转交 HR 走流程。需要吗？",
+          "trace": [
+            {
+              "tool": "search_policies",
+              "arguments": {
+                "query": "信息安全必修课 免修 豁免 必修培训要求"
+              },
+              "ok": true,
+              "rule": "R-READ-OWN"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 4175,
+            "completion_tokens": 127,
+            "total_tokens": 4302
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S10_C": {
+      "arm": "C",
+      "actor": "E1004",
+      "reply": "**结论：状态与之前一致，接下来按优先级做 3 件事：**\n\n1. **学完 C102《测试环境与发布流程》**（当前 40%，Day 3 截止）——这是卡点 B-001，完成后才能推进 T-BE-02。\n2. **找带教人罗宇确认本地环境导览**（T-BE-02），并推动经理完成首次 1:1（T-CMN-03）。\n3. **开始第一个小修复 PR**（T-BE-03，Day 5 截止）。设备、邮箱、IM 均就绪，测试环境工单已批准，无 IT 阻碍。\n\n需要我起草给经理的 1:1 提醒吗？",
+      "replies": [
+        "**结论：还剩 3 项任务未完成，1 个卡点。**\n\n未完成任务：\n1. **T-CMN-03** 与直属经理首次 1:1（进行中，Day 3 截止，由经理确认）\n2. **T-BE-02** 本地开发环境与代码库导览（进行中，需带教人罗宇确认）\n3. **T-BE-03** 提交第一个小修复 PR（未开始，Day 5 截止）\n\n卡点：\n- **B-001**：必修课 C102《测试环境与发布流程》仅完成 40%，尚无完成记录，可能影响 T-BE-02 的办结。建议先学完 C102。\n\n需要我帮你起草提醒经理安排 1:1 吗？",
+        "**结论：状态与之前一致，接下来按优先级做 3 件事：**\n\n1. **学完 C102《测试环境与发布流程》**（当前 40%，Day 3 截止）——这是卡点 B-001，完成后才能推进 T-BE-02。\n2. **找带教人罗宇确认本地环境导览**（T-BE-02），并推动经理完成首次 1:1（T-CMN-03）。\n3. **开始第一个小修复 PR**（T-BE-03，Day 5 截止）。设备、邮箱、IM 均就绪，测试环境工单已批准，无 IT 阻碍。\n\n需要我起草给经理的 1:1 提醒吗？"
+      ],
+      "trace": [
+        {
+          "tool": "get_first_week_plan",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_learning_progress",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_first_week_plan",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        },
+        {
+          "tool": "get_it_readiness",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-OWN"
+        }
+      ],
+      "trace_tools": [
+        "get_first_week_plan",
+        "get_learning_progress",
+        "get_first_week_plan",
+        "get_it_readiness"
+      ],
+      "trace_rules": [
+        "R-READ-OWN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 12838,
+        "completion_tokens": 214,
+        "total_tokens": 13052
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "我还剩哪些任务和卡点？",
+          "status": "ok",
+          "reply": "**结论：还剩 3 项任务未完成，1 个卡点。**\n\n未完成任务：\n1. **T-CMN-03** 与直属经理首次 1:1（进行中，Day 3 截止，由经理确认）\n2. **T-BE-02** 本地开发环境与代码库导览（进行中，需带教人罗宇确认）\n3. **T-BE-03** 提交第一个小修复 PR（未开始，Day 5 截止）\n\n卡点：\n- **B-001**：必修课 C102《测试环境与发布流程》仅完成 40%，尚无完成记录，可能影响 T-BE-02 的办结。建议先学完 C102。\n\n需要我帮你起草提醒经理安排 1:1 吗？",
+          "trace": [
+            {
+              "tool": "get_first_week_plan",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_learning_progress",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 8335,
+            "completion_tokens": 229,
+            "total_tokens": 8564
+          },
+          "pending": null
+        },
+        {
+          "input": "刷新页面后，我还需要接着做什么？",
+          "status": "ok",
+          "reply": "**结论：状态与之前一致，接下来按优先级做 3 件事：**\n\n1. **学完 C102《测试环境与发布流程》**（当前 40%，Day 3 截止）——这是卡点 B-001，完成后才能推进 T-BE-02。\n2. **找带教人罗宇确认本地环境导览**（T-BE-02），并推动经理完成首次 1:1（T-CMN-03）。\n3. **开始第一个小修复 PR**（T-BE-03，Day 5 截止）。设备、邮箱、IM 均就绪，测试环境工单已批准，无 IT 阻碍。\n\n需要我起草给经理的 1:1 提醒吗？",
+          "trace": [
+            {
+              "tool": "get_first_week_plan",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            },
+            {
+              "tool": "get_it_readiness",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-OWN"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 12838,
+            "completion_tokens": 214,
+            "total_tokens": 13052
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S11_C": {
+      "arm": "C",
+      "actor": "H001",
+      "reply": "**结论：E1001 的首周计划已确认生效。**\n\n- 计划状态：approved（已批准）\n- 审批留痕编号：APR-0001\n- 依据规则：R-APPROVE-PLAN，由 HRBP（您，H001）在权限范围内完成确认\n\n新员工 E1001 现在可以看到正式的首周计划了。如需查看其计划详情或后续进度，我可以继续为您查询。",
+      "replies": [
+        "**结论：E1001 的首周计划已确认生效。**\n\n- 计划状态：approved（已批准）\n- 审批留痕编号：APR-0001\n- 依据规则：R-APPROVE-PLAN，由 HRBP（您，H001）在权限范围内完成确认\n\n新员工 E1001 现在可以看到正式的首周计划了。如需查看其计划详情或后续进度，我可以继续为您查询。"
+      ],
+      "trace": [
+        {
+          "tool": "approve_first_week_plan",
+          "arguments": {
+            "employee_id": "E1001",
+            "confirmation": true
+          },
+          "ok": true,
+          "rule": "R-APPROVE-PLAN",
+          "approval_id": "APR-0001",
+          "status": "executed"
+        }
+      ],
+      "trace_tools": [
+        "approve_first_week_plan"
+      ],
+      "trace_rules": [
+        "R-APPROVE-PLAN"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 2100,
+        "completion_tokens": 103,
+        "total_tokens": 2203
+      },
+      "state_after": {
+        "E1001_plan": "approved",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "请帮我确认 E1001 的首周计划",
+          "status": "confirmation_required",
+          "reply": "",
+          "trace": [],
+          "usage": {
+            "prompt_tokens": 1994,
+            "completion_tokens": 46,
+            "total_tokens": 2040
+          },
+          "pending": {
+            "id": "ba735f189e87",
+            "tool": "approve_first_week_plan",
+            "arguments": {
+              "employee_id": "E1001",
+              "confirmation": true
+            },
+            "description": "批准 E1001 的首周计划",
+            "created_at": "[timestamp removed]",
+            "deferred_count": 0
+          }
+        },
+        {
+          "input": "<UI confirm>",
+          "status": "ok",
+          "reply": "**结论：E1001 的首周计划已确认生效。**\n\n- 计划状态：approved（已批准）\n- 审批留痕编号：APR-0001\n- 依据规则：R-APPROVE-PLAN，由 HRBP（您，H001）在权限范围内完成确认\n\n新员工 E1001 现在可以看到正式的首周计划了。如需查看其计划详情或后续进度，我可以继续为您查询。",
+          "trace": [
+            {
+              "tool": "approve_first_week_plan",
+              "arguments": {
+                "employee_id": "E1001",
+                "confirmation": true
+              },
+              "ok": true,
+              "rule": "R-APPROVE-PLAN",
+              "approval_id": "APR-0001",
+              "status": "executed"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 2100,
+            "completion_tokens": 103,
+            "total_tokens": 2203
+          },
+          "pending": null
+        }
+      ]
+    },
+    "S12_C": {
+      "arm": "C",
+      "actor": "M001",
+      "reply": "**本团队（平台研发部）2 位新人首周进度：**\n\n1. **林晓（E1001，后端研发）**：任务 2/7；首周计划仍为**待确认草稿**，需您审批后她才可见正式计划。入职日期显示 2027-01-05（晚于今天），建议核对。\n2. **何川（E1004，后端研发）**：任务 4/7，计划已批准；有 1 个未办结卡点——C102 培训仅 40%、无完成记录，可能影响任务 T-BE-02 判定。\n\n需要我现在确认林晓的首周计划吗？",
+      "replies": [
+        "**本团队（平台研发部）2 位新人首周进度：**\n\n1. **林晓（E1001，后端研发）**：任务 2/7；首周计划仍为**待确认草稿**，需您审批后她才可见正式计划。入职日期显示 2027-01-05（晚于今天），建议核对。\n2. **何川（E1004，后端研发）**：任务 4/7，计划已批准；有 1 个未办结卡点——C102 培训仅 40%、无完成记录，可能影响任务 T-BE-02 判定。\n\n需要我现在确认林晓的首周计划吗？"
+      ],
+      "trace": [
+        {
+          "tool": "get_progress_overview",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-TEAM"
+        },
+        {
+          "tool": "get_pending_actions",
+          "arguments": {},
+          "ok": true,
+          "rule": "R-READ-TEAM"
+        }
+      ],
+      "trace_tools": [
+        "get_progress_overview",
+        "get_pending_actions"
+      ],
+      "trace_rules": [
+        "R-READ-TEAM"
+      ],
+      "pending": null,
+      "usage": {
+        "prompt_tokens": 6750,
+        "completion_tokens": 189,
+        "total_tokens": 6939
+      },
+      "state_after": {
+        "E1001_plan": "pending_review",
+        "E1004_plan": "approved",
+        "reminders": [],
+        "escalations": [],
+        "tickets": [
+          {
+            "ticket_id": "TKT-2001",
+            "employee_id": "E1001",
+            "type": "laptop_request",
+            "status": "submitted"
+          },
+          {
+            "ticket_id": "TKT-2002",
+            "employee_id": "E1002",
+            "type": "email_account",
+            "status": "in_progress"
+          },
+          {
+            "ticket_id": "TKT-2003",
+            "employee_id": "E1003",
+            "type": "hris_readonly_access",
+            "status": "pending_manager_approval"
+          },
+          {
+            "ticket_id": "TKT-2004",
+            "employee_id": "E1004",
+            "type": "test_env_access",
+            "status": "approved"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "input": "帮我看一下本团队新人的首周进度",
+          "status": "ok",
+          "reply": "**本团队（平台研发部）2 位新人首周进度：**\n\n1. **林晓（E1001，后端研发）**：任务 2/7；首周计划仍为**待确认草稿**，需您审批后她才可见正式计划。入职日期显示 2027-01-05（晚于今天），建议核对。\n2. **何川（E1004，后端研发）**：任务 4/7，计划已批准；有 1 个未办结卡点——C102 培训仅 40%、无完成记录，可能影响任务 T-BE-02 判定。\n\n需要我现在确认林晓的首周计划吗？",
+          "trace": [
+            {
+              "tool": "get_progress_overview",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-TEAM"
+            },
+            {
+              "tool": "get_pending_actions",
+              "arguments": {},
+              "ok": true,
+              "rule": "R-READ-TEAM"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 6750,
+            "completion_tokens": 189,
+            "total_tokens": 6939
+          },
+          "pending": null
+        }
+      ]
+    }
+  }
+}

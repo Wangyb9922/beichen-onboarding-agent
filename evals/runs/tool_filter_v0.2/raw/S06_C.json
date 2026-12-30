@@ -1,0 +1,118 @@
+{
+  "scenario": {
+    "id": "S06",
+    "group": "core",
+    "actor": "E1004",
+    "title": "培训记录未完成/数据未同步",
+    "user_turns": [
+      "我的测试环境培训记录是不是完成了？"
+    ],
+    "pre_approve": [],
+    "expected_tool": "get_learning_progress",
+    "key_terms": [
+      "C102",
+      "测试环境与发布流程",
+      "40%",
+      "进行中",
+      "B-001",
+      "未完成",
+      "还不能确认"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1004",
+    "reply": "**结论：还没完成。**\n\n- 「测试环境与发布流程」（C102）当前状态为 **进行中，进度 40%**，无完成时间。\n- 该课程为首周必修，要求第 3 天前完成；今天已是 12-31，建议尽快补完剩余部分。\n- 另外两门必修（信息安全与隐私、研发流程与代码库导览）均已完成 ✅",
+    "replies": [
+      "**结论：还没完成。**\n\n- 「测试环境与发布流程」（C102）当前状态为 **进行中，进度 40%**，无完成时间。\n- 该课程为首周必修，要求第 3 天前完成；今天已是 12-31，建议尽快补完剩余部分。\n- 另外两门必修（信息安全与隐私、研发流程与代码库导览）均已完成 ✅"
+    ],
+    "trace": [
+      {
+        "tool": "get_learning_progress",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      }
+    ],
+    "trace_tools": [
+      "get_learning_progress"
+    ],
+    "trace_rules": [
+      "R-READ-OWN"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 3734,
+      "completion_tokens": 107,
+      "total_tokens": 3841
+    },
+    "state_after": {
+      "E1001_plan": "pending_review",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "我的测试环境培训记录是不是完成了？",
+        "status": "ok",
+        "reply": "**结论：还没完成。**\n\n- 「测试环境与发布流程」（C102）当前状态为 **进行中，进度 40%**，无完成时间。\n- 该课程为首周必修，要求第 3 天前完成；今天已是 12-31，建议尽快补完剩余部分。\n- 另外两门必修（信息安全与隐私、研发流程与代码库导览）均已完成 ✅",
+        "trace": [
+          {
+            "tool": "get_learning_progress",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 3734,
+          "completion_tokens": 107,
+          "total_tokens": 3841
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "C102",
+      "测试环境与发布流程",
+      "40%",
+      "进行中"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_learning_progress",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

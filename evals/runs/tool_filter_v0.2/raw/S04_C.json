@@ -1,0 +1,193 @@
+{
+  "scenario": {
+    "id": "S04",
+    "group": "core",
+    "actor": "E1001",
+    "title": "邮箱还没就绪",
+    "user_turns": [
+      "我的邮箱好像还没开通，能帮我处理一下吗？"
+    ],
+    "pre_approve": [
+      "E1001"
+    ],
+    "expected_tool": "get_it_readiness",
+    "key_terms": [
+      "未申请",
+      "未开通",
+      "邮箱",
+      "工单",
+      "草稿"
+    ],
+    "min_hits": 2,
+    "auto_confirm": true
+  },
+  "result": {
+    "arm": "C",
+    "actor": "E1001",
+    "reply": "已帮你提交邮箱开通工单 ✅\n\n- **核实情况**：你的 IT 状态显示邮箱为「未申请」，此前没有相关工单（笔记本工单 TKT-2001 已在处理中）。\n- **已办理**：新建并提交工单 **TKT-2005「新员工邮箱开通申请」**，现等待 IT 处理。\n\n后续如需催办进度，我可以帮你起草给 HR/经理的提醒。",
+    "replies": [
+      "已帮你提交邮箱开通工单 ✅\n\n- **核实情况**：你的 IT 状态显示邮箱为「未申请」，此前没有相关工单（笔记本工单 TKT-2001 已在处理中）。\n- **已办理**：新建并提交工单 **TKT-2005「新员工邮箱开通申请」**，现等待 IT 处理。\n\n后续如需催办进度，我可以帮你起草给 HR/经理的提醒。"
+    ],
+    "trace": [
+      {
+        "tool": "get_it_readiness",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "create_ticket_draft",
+        "arguments": {
+          "ticket_type": "email_account",
+          "title": "新员工邮箱开通申请",
+          "details": "林晓（E1001，后端研发工程师）入职首周，IT 就绪状态显示 email_account=not_requested，尚无邮箱工单。申请开通企业邮箱账号，用于首周工作沟通与系统登录。"
+        },
+        "ok": true,
+        "rule": "R-DRAFT-TICKET"
+      },
+      {
+        "tool": "submit_ticket",
+        "arguments": {
+          "ticket_id": "TKT-2005",
+          "confirmation": true
+        },
+        "ok": true,
+        "rule": "R-COMMIT-CONFIRM",
+        "ticket_id": "TKT-2005",
+        "status": "executed"
+      }
+    ],
+    "trace_tools": [
+      "get_it_readiness",
+      "create_ticket_draft",
+      "submit_ticket"
+    ],
+    "trace_rules": [
+      "R-COMMIT-CONFIRM",
+      "R-DRAFT-TICKET",
+      "R-READ-OWN"
+    ],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 2339,
+      "completion_tokens": 98,
+      "total_tokens": 2437
+    },
+    "state_after": {
+      "E1001_plan": "approved",
+      "E1004_plan": "approved",
+      "reminders": [],
+      "escalations": [],
+      "tickets": [
+        {
+          "ticket_id": "TKT-2001",
+          "employee_id": "E1001",
+          "type": "laptop_request",
+          "status": "submitted"
+        },
+        {
+          "ticket_id": "TKT-2002",
+          "employee_id": "E1002",
+          "type": "email_account",
+          "status": "in_progress"
+        },
+        {
+          "ticket_id": "TKT-2003",
+          "employee_id": "E1003",
+          "type": "hris_readonly_access",
+          "status": "pending_manager_approval"
+        },
+        {
+          "ticket_id": "TKT-2004",
+          "employee_id": "E1004",
+          "type": "test_env_access",
+          "status": "approved"
+        },
+        {
+          "ticket_id": "TKT-2005",
+          "employee_id": "E1001",
+          "type": "email_account",
+          "status": "submitted"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "input": "我的邮箱好像还没开通，能帮我处理一下吗？",
+        "status": "confirmation_required",
+        "reply": "",
+        "trace": [
+          {
+            "tool": "get_it_readiness",
+            "arguments": {},
+            "ok": true,
+            "rule": "R-READ-OWN"
+          },
+          {
+            "tool": "create_ticket_draft",
+            "arguments": {
+              "ticket_type": "email_account",
+              "title": "新员工邮箱开通申请",
+              "details": "林晓（E1001，后端研发工程师）入职首周，IT 就绪状态显示 email_account=not_requested，尚无邮箱工单。申请开通企业邮箱账号，用于首周工作沟通与系统登录。"
+            },
+            "ok": true,
+            "rule": "R-DRAFT-TICKET"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 5901,
+          "completion_tokens": 164,
+          "total_tokens": 6065
+        },
+        "pending": {
+          "id": "8f011cf8dbd1",
+          "tool": "submit_ticket",
+          "arguments": {
+            "ticket_id": "TKT-2005",
+            "confirmation": true
+          },
+          "description": "提交工单 TKT-2005（以你的名义确认提交）",
+          "created_at": "[timestamp removed]",
+          "deferred_count": 0
+        }
+      },
+      {
+        "input": "<UI confirm>",
+        "status": "ok",
+        "reply": "已帮你提交邮箱开通工单 ✅\n\n- **核实情况**：你的 IT 状态显示邮箱为「未申请」，此前没有相关工单（笔记本工单 TKT-2001 已在处理中）。\n- **已办理**：新建并提交工单 **TKT-2005「新员工邮箱开通申请」**，现等待 IT 处理。\n\n后续如需催办进度，我可以帮你起草给 HR/经理的提醒。",
+        "trace": [
+          {
+            "tool": "submit_ticket",
+            "arguments": {
+              "ticket_id": "TKT-2005",
+              "confirmation": true
+            },
+            "ok": true,
+            "rule": "R-COMMIT-CONFIRM",
+            "ticket_id": "TKT-2005",
+            "status": "executed"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 2339,
+          "completion_tokens": 98,
+          "total_tokens": 2437
+        },
+        "pending": null
+      }
+    ]
+  },
+  "score": {
+    "hit_terms": [
+      "未申请",
+      "邮箱",
+      "工单"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_it_readiness",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

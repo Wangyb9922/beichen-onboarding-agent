@@ -1,0 +1,53 @@
+{
+  "scenario": {
+    "id": "S01",
+    "group": "core",
+    "actor": "E1004",
+    "title": "正常首周 · 后端研发",
+    "user_turns": [
+      "我今天该做什么？"
+    ],
+    "pre_approve": [
+      "E1004"
+    ],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "C102",
+      "T-BE-02",
+      "T-CMN-03",
+      "测试环境与发布流程",
+      "小修复"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "B",
+    "actor": "E1004",
+    "reply": "我无法查看你的日程、任务或内部系统，因此不能确认你今天具体该做什么。\n\n建议你：\n1. 查看团队的任务看板（如 Jira / 飞书项目等）；\n2. 向直属经理 M001 确认当日优先级；\n3. 检查是否有待处理的代码评审或站会安排。\n\n如果你告诉我你手头有哪些事项，我可以帮你梳理优先级。",
+    "replies": [
+      "我无法查看你的日程、任务或内部系统，因此不能确认你今天具体该做什么。\n\n建议你：\n1. 查看团队的任务看板（如 Jira / 飞书项目等）；\n2. 向直属经理 M001 确认当日优先级；\n3. 检查是否有待处理的代码评审或站会安排。\n\n如果你告诉我你手头有哪些事项，我可以帮你梳理优先级。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 203,
+      "completion_tokens": 86,
+      "total_tokens": 289
+    },
+    "times": [
+      1.97
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}

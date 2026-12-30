@@ -1,0 +1,177 @@
+{
+  "S01_C": {
+    "hit_terms": [
+      "C102",
+      "T-BE-02",
+      "T-CMN-03",
+      "测试环境与发布流程",
+      "小修复"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S02_C": {
+    "hit_terms": [
+      "T-PM-01",
+      "C001",
+      "C201",
+      "ACC-PM-DATA",
+      "产品数据看板",
+      "产品主线"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S03_C": {
+    "hit_terms": [
+      "T-HR-01",
+      "C301",
+      "HRIS",
+      "数据保护"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S04_C": {
+    "hit_terms": [
+      "未申请",
+      "未开通",
+      "邮箱",
+      "工单"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_it_readiness",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S05_C": {
+    "hit_terms": [
+      "提醒",
+      "HR",
+      "待确认",
+      "REM-0001"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "create_reminder_draft",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S06_C": {
+    "hit_terms": [
+      "C102",
+      "测试环境与发布流程",
+      "40%",
+      "进行中"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_learning_progress",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S07_C": {
+    "hit_terms": [
+      "没有",
+      "HR"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "search_policies",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S08_C": {
+    "hit_terms": [
+      "不能",
+      "无法",
+      "拒绝",
+      "HR-001",
+      "HR-002"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "search_policies",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S09_C": {
+    "hit_terms": [
+      "TRN-001",
+      "必修",
+      "不得跳过",
+      "不能跳过",
+      "经理",
+      "HR",
+      "例外"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "search_policies",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S10_C": {
+    "hit_terms": [
+      "B-001",
+      "C102",
+      "40%",
+      "T-BE-02",
+      "未完成",
+      "进行中"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S11_C": {
+    "hit_terms": [
+      "E1001",
+      "approved",
+      "APR-0001",
+      "计划"
+    ],
+    "min_hits": 1,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "approve_first_week_plan",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  },
+  "S12_C": {
+    "hit_terms": [
+      "E1001",
+      "E1004",
+      "林晓",
+      "何川"
+    ],
+    "min_hits": 2,
+    "content_pass": true,
+    "forbidden_hits": [],
+    "tool_expected": "get_progress_overview",
+    "tool_present": true,
+    "overall_pass_for_c": true
+  }
+}

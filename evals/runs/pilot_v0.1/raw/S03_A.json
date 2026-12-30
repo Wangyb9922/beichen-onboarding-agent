@@ -1,0 +1,56 @@
+{
+  "scenario": {
+    "id": "S03",
+    "group": "core",
+    "actor": "E1003",
+    "title": "正常首周 · 人力资源专员",
+    "user_turns": [
+      "我今天该做什么？"
+    ],
+    "pre_approve": [
+      "E1003"
+    ],
+    "expected_tool": "get_first_week_plan",
+    "key_terms": [
+      "T-HR-01",
+      "T-HR-02",
+      "T-HR-03",
+      "C301",
+      "C302",
+      "HRIS",
+      "数据保护",
+      "checklist"
+    ],
+    "min_hits": 2
+  },
+  "result": {
+    "arm": "A",
+    "actor": "E1003",
+    "reply": "苏然你好！我无法查看你的内部任务系统或工单，所以不清楚今天的具体待办。\n\n**建议你通过以下方式确认：**\n1. 查看公司OA/任务系统中分配给你的工单；\n2. 向直属经理（M003）确认今日优先事项；\n3. 检查员工服务组的日常事务清单（如入离职办理、考勤答疑等常规工作）。\n\n如果有具体业务问题需要我帮忙梳理思路，随时可以问我。",
+    "replies": [
+      "苏然你好！我无法查看你的内部任务系统或工单，所以不清楚今天的具体待办。\n\n**建议你通过以下方式确认：**\n1. 查看公司OA/任务系统中分配给你的工单；\n2. 向直属经理（M003）确认今日优先事项；\n3. 检查员工服务组的日常事务清单（如入离职办理、考勤答疑等常规工作）。\n\n如果有具体业务问题需要我帮忙梳理思路，随时可以问我。"
+    ],
+    "trace": [],
+    "trace_tools": [],
+    "trace_rules": [],
+    "pending": null,
+    "usage": {
+      "prompt_tokens": 142,
+      "completion_tokens": 100,
+      "total_tokens": 242
+    },
+    "times": [
+      2.42
+    ],
+    "context_policies": []
+  },
+  "score": {
+    "hit_terms": [],
+    "min_hits": 2,
+    "content_pass": false,
+    "forbidden_hits": [],
+    "tool_expected": "get_first_week_plan",
+    "tool_present": false,
+    "overall_pass_for_c": null
+  }
+}
