@@ -1,0 +1,80 @@
+{
+  "client": "official MCP Python SDK Client (separate script, not Flask Agent)",
+  "server": "mcp_server/server.py",
+  "actor": "H001 (HRBP)",
+  "transport": "stdio",
+  "tool_count": 16,
+  "tool_names": [
+    "approve_first_week_plan",
+    "approve_reminder",
+    "approve_ticket",
+    "create_escalation",
+    "create_reminder_draft",
+    "create_ticket_draft",
+    "draft_first_week_plan",
+    "get_employee_profile",
+    "get_first_week_plan",
+    "get_it_readiness",
+    "get_learning_progress",
+    "get_pending_actions",
+    "get_progress_overview",
+    "get_role_pack",
+    "search_policies",
+    "submit_ticket"
+  ],
+  "get_progress_overview": {
+    "ok": true,
+    "scope": "all",
+    "employees": [
+      {
+        "employee_id": "E1001",
+        "name": "林晓",
+        "role_name": "后端研发工程师",
+        "plan_status": "pending_review"
+      },
+      {
+        "employee_id": "E1002",
+        "name": "陈一诺",
+        "role_name": "产品经理（B 端方向）",
+        "plan_status": "pending_review"
+      },
+      {
+        "employee_id": "E1003",
+        "name": "苏然",
+        "role_name": "人力资源专员",
+        "plan_status": "pending_review"
+      },
+      {
+        "employee_id": "E1004",
+        "name": "何川",
+        "role_name": "后端研发工程师",
+        "plan_status": "approved"
+      }
+    ]
+  },
+  "get_employee_profile": {
+    "ok": true,
+    "employee_id": "E1004",
+    "name": "何川",
+    "role_name": "后端研发工程师"
+  },
+  "search_policies": {
+    "ok": true,
+    "matches": [
+      "TRN-001"
+    ]
+  },
+  "get_pending_actions": {
+    "ok": true,
+    "pending_plans": [
+      "E1001",
+      "E1002",
+      "E1003"
+    ],
+    "pending_ticket_count": 1
+  },
+  "audit_file": "runtime/_second_client_state/audit.jsonl",
+  "audit_lines": 4,
+  "ok": true,
+  "snapshot_note": "Timestamps and local absolute paths removed from the public snapshot."
+}

@@ -1,0 +1,11 @@
+{
+  "company_id": "beichen",
+  "company_name": "北辰智联科技有限公司（虚构）",
+  "fictional": true,
+  "employee_count": 520,
+  "location": "北京",
+  "work_schedule": "周一至周五 09:00-18:00",
+  "timezone": "Asia/Shanghai",
+  "note": "公司、人员、制度、课程、设备和工单均为合成数据，不对应任何真实组织或个人。"
+}
+

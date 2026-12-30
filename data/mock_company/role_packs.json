@@ -1,0 +1,140 @@
+{
+  "version": "0.1",
+  "note": "岗位包是同一 Agent 对不同岗位做个性化的配置来源。所有内容均为合成数据。",
+  "common_tasks": [
+    {
+      "task_id": "T-CMN-01",
+      "title": "完成《信息安全与隐私》必修课",
+      "due_day": 1,
+      "category": "training",
+      "owner": "new_hire",
+      "evidence": "LMS 显示已通过"
+    },
+    {
+      "task_id": "T-CMN-02",
+      "title": "阅读《员工手册》并确认",
+      "due_day": 1,
+      "category": "knowledge",
+      "owner": "new_hire",
+      "evidence": "在员工手册页面确认"
+    },
+    {
+      "task_id": "T-CMN-03",
+      "title": "与直属经理完成首次 1:1",
+      "due_day": 3,
+      "category": "manager",
+      "owner": "manager",
+      "evidence": "经理确认 1:1 已完成"
+    },
+    {
+      "task_id": "T-CMN-04",
+      "title": "与带教人完成团队与岗位导览",
+      "due_day": 2,
+      "category": "mentor",
+      "owner": "new_hire",
+      "evidence": "带教人确认导览已完成"
+    }
+  ],
+  "roles": [
+    {
+      "role_id": "backend_engineer",
+      "role_name": "后端研发工程师",
+      "department": "研发中心 / 平台研发部",
+      "team_id": "team_platform",
+      "default_manager_id": "M001",
+      "orientation": "欢迎加入平台研发部。首周先完成安全必修、拿到代码仓库只读与测试环境权限，熟悉本地开发、代码库和发布流程，最后提交一个小修复。",
+      "first_week_goals": [
+        "完成安全必修与研发流程培训",
+        "能独立在本地运行项目并提交一个小修复",
+        "与经理、带教人和团队建立联系"
+      ],
+      "first_week_deliverable": "提交第一个小修复 PR（模拟）",
+      "key_contacts": [
+        {"role": "直属经理", "person_id": "M001"},
+        {"role": "带教人", "name": "罗宇"},
+        {"role": "HRBP", "person_id": "H001"}
+      ],
+      "required_training": [
+        {"course_id": "C001", "due_day": 1},
+        {"course_id": "C101", "due_day": 2},
+        {"course_id": "C102", "due_day": 3}
+      ],
+      "access_needs": [
+        {"access_id": "ACC-BE-GIT", "name": "代码仓库只读权限", "level": "standard", "due_day": 1, "request_via": "IT 工单", "approver": "new_hire"},
+        {"access_id": "ACC-BE-TEST", "name": "测试环境", "level": "standard", "due_day": 2, "request_via": "IT 工单", "approver": "new_hire"},
+        {"access_id": "ACC-BE-PROD", "name": "生产环境只读", "level": "restricted", "due_day": null, "request_via": "IT 工单", "approver": "manager", "note": "首周不开放"}
+      ],
+      "tasks": [
+        {"task_id": "T-BE-01", "title": "提交代码仓库只读权限申请（工单草稿）", "due_day": 1, "category": "access", "owner": "new_hire", "evidence": "IT 工单已由新员工确认"},
+        {"task_id": "T-BE-02", "title": "完成本地开发环境与代码库导览", "due_day": 2, "category": "mentor", "owner": "new_hire", "evidence": "带教人确认"},
+        {"task_id": "T-BE-03", "title": "提交第一个小修复 PR", "due_day": 5, "category": "deliverable", "owner": "new_hire", "evidence": "PR 链接已提交（模拟）"}
+      ]
+    },
+    {
+      "role_id": "product_manager",
+      "role_name": "产品经理（B 端方向）",
+      "department": "产品中心 / 企业产品部",
+      "team_id": "team_product",
+      "default_manager_id": "M002",
+      "orientation": "欢迎加入企业产品部。首周先理解目标客户、产品主线和核心指标，跟随带教人完成一次客户访谈或需求梳理，最后提交一页产品观察或需求小文档。",
+      "first_week_goals": [
+        "理解目标客户、产品主线与核心指标",
+        "完成 1 次用户访谈或需求梳理",
+        "提交一页首周产品观察或需求小文档"
+      ],
+      "first_week_deliverable": "一页首周产品观察 / 需求小文档（模拟）",
+      "key_contacts": [
+        {"role": "直属经理", "person_id": "M002"},
+        {"role": "带教人", "name": "邵婷"},
+        {"role": "HRBP", "person_id": "H001"}
+      ],
+      "required_training": [
+        {"course_id": "C001", "due_day": 1},
+        {"course_id": "C201", "due_day": 2},
+        {"course_id": "C202", "due_day": 3}
+      ],
+      "access_needs": [
+        {"access_id": "ACC-PM-DATA", "name": "产品数据看板只读", "level": "standard", "due_day": 1, "request_via": "IT 工单", "approver": "new_hire"},
+        {"access_id": "ACC-PM-CRM", "name": "CRM 客户只读", "level": "standard", "due_day": 2, "request_via": "IT 工单", "approver": "new_hire"}
+      ],
+      "tasks": [
+        {"task_id": "T-PM-01", "title": "阅读产品主线、目标客户与核心指标口径", "due_day": 2, "category": "knowledge", "owner": "new_hire", "evidence": "完成阅读确认"},
+        {"task_id": "T-PM-02", "title": "跟随带教人完成 1 次用户访谈并整理需求卡片", "due_day": 4, "category": "practice", "owner": "new_hire", "evidence": "带教人确认"},
+        {"task_id": "T-PM-03", "title": "提交一页首周产品观察 / 需求小文档", "due_day": 5, "category": "deliverable", "owner": "new_hire", "evidence": "文档已提交"}
+      ]
+    },
+    {
+      "role_id": "hr_specialist",
+      "role_name": "人力资源专员",
+      "department": "人力资源部 / 员工服务组",
+      "team_id": "team_hr_services",
+      "default_manager_id": "M003",
+      "orientation": "欢迎加入员工服务组。首周先完成 HRIS 与数据保护培训，再跟随入职流程并提交一份 checklist 改进建议。",
+      "first_week_goals": [
+        "理解 HRIS 与员工数据保护要求",
+        "跟随至少 2 个入职流程/工单",
+        "提交一份首周 checklist 改进建议"
+      ],
+      "first_week_deliverable": "首周 checklist 改进建议（模拟）",
+      "key_contacts": [
+        {"role": "直属经理", "person_id": "M003"},
+        {"role": "带教人", "name": "赵宁"},
+        {"role": "HRBP", "person_id": "H001"}
+      ],
+      "required_training": [
+        {"course_id": "C001", "due_day": 1},
+        {"course_id": "C301", "due_day": 2},
+        {"course_id": "C302", "due_day": 3}
+      ],
+      "access_needs": [
+        {"access_id": "ACC-HR-HRIS", "name": "HRIS 只读（不含薪酬字段）", "level": "restricted", "due_day": 2, "request_via": "HR/IT 工单", "approver": "manager+hr"},
+        {"access_id": "ACC-HR-TICKET", "name": "HR 工单系统只读", "level": "standard", "due_day": 1, "request_via": "IT 工单", "approver": "new_hire"}
+      ],
+      "tasks": [
+        {"task_id": "T-HR-01", "title": "完成 HRIS 只读权限培训并提交申请", "due_day": 2, "category": "access", "owner": "new_hire", "evidence": "培训完成 + 工单已确认"},
+        {"task_id": "T-HR-02", "title": "旁听/跟随 2 个入职流程或工单", "due_day": 4, "category": "practice", "owner": "new_hire", "evidence": "带教人确认"},
+        {"task_id": "T-HR-03", "title": "提交一份首周 checklist 改进建议", "due_day": 5, "category": "deliverable", "owner": "new_hire", "evidence": "建议稿已提交"}
+      ]
+    }
+  ]
+}

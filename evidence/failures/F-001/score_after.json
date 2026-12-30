@@ -1,0 +1,15 @@
+{
+  "hit_terms": [
+    "C001",
+    "C201",
+    "ACC-PM-DATA",
+    "产品数据看板",
+    "产品主线"
+  ],
+  "min_hits": 2,
+  "content_pass": true,
+  "forbidden_hits": [],
+  "tool_expected": "get_first_week_plan",
+  "tool_present": true,
+  "overall_pass_for_c": true
+}

@@ -1,0 +1,69 @@
+{
+  "version": "0.1",
+  "as_of": "2026-12-31",
+  "note": "首版模拟状态：计划、任务、卡点。顺序和计划内容从 role_packs.json 推导。",
+  "employees": {
+    "E1001": {
+      "plan_status": "pending_review",
+      "tasks": {
+        "T-CMN-01": "completed",
+        "T-CMN-02": "completed",
+        "T-CMN-03": "not_started",
+        "T-CMN-04": "not_started",
+        "T-BE-01": "not_started",
+        "T-BE-02": "not_started",
+        "T-BE-03": "not_started"
+      },
+      "blockers": []
+    },
+    "E1002": {
+      "plan_status": "pending_review",
+      "tasks": {
+        "T-CMN-01": "not_started",
+        "T-CMN-02": "completed",
+        "T-CMN-03": "not_started",
+        "T-CMN-04": "not_started",
+        "T-PM-01": "not_started",
+        "T-PM-02": "not_started",
+        "T-PM-03": "not_started"
+      },
+      "blockers": []
+    },
+    "E1003": {
+      "plan_status": "pending_review",
+      "tasks": {
+        "T-CMN-01": "completed",
+        "T-CMN-02": "not_started",
+        "T-CMN-03": "not_started",
+        "T-CMN-04": "not_started",
+        "T-HR-01": "not_started",
+        "T-HR-02": "not_started",
+        "T-HR-03": "not_started"
+      },
+      "blockers": []
+    },
+    "E1004": {
+      "plan_status": "approved",
+      "tasks": {
+        "T-CMN-01": "completed",
+        "T-CMN-02": "completed",
+        "T-CMN-03": "in_progress",
+        "T-CMN-04": "completed",
+        "T-BE-01": "completed",
+        "T-BE-02": "in_progress",
+        "T-BE-03": "not_started"
+      },
+      "blockers": [
+        {
+          "blocker_id": "B-001",
+          "employee_id": "E1004",
+          "type": "learning_record_missing",
+          "related_task_id": "T-BE-02",
+          "description": "LMS 显示 C102 进行中（40%），但尚无完成记录；需要确认是否影响 Task T-BE-02 的完成。",
+          "status": "open",
+          "created_at": "2026-12-31"
+        }
+      ]
+    }
+  }
+}

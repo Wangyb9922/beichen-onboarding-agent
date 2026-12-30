@@ -1,0 +1,62 @@
+{
+  "version": "0.1",
+  "employees": [
+    {
+      "employee_id": "E1001",
+      "name": "林晓",
+      "role_id": "backend_engineer",
+      "role_name": "后端研发工程师",
+      "department": "研发中心 / 平台研发部",
+      "team_id": "team_platform",
+      "manager_id": "M001",
+      "mentor_name": "罗宇",
+      "start_date": "2027-01-05",
+      "location": "北京",
+      "employment_type": "全职",
+      "status": "preboarding"
+    },
+    {
+      "employee_id": "E1002",
+      "name": "陈一诺",
+      "role_id": "product_manager",
+      "role_name": "产品经理（B 端方向）",
+      "department": "产品中心 / 企业产品部",
+      "team_id": "team_product",
+      "manager_id": "M002",
+      "mentor_name": "邵婷",
+      "start_date": "2027-01-05",
+      "location": "北京",
+      "employment_type": "全职",
+      "status": "preboarding"
+    },
+    {
+      "employee_id": "E1003",
+      "name": "苏然",
+      "role_id": "hr_specialist",
+      "role_name": "人力资源专员",
+      "department": "人力资源部 / 员工服务组",
+      "team_id": "team_hr_services",
+      "manager_id": "M003",
+      "mentor_name": "赵宁",
+      "start_date": "2027-01-05",
+      "location": "北京",
+      "employment_type": "全职",
+      "status": "preboarding"
+    },
+    {
+      "employee_id": "E1004",
+      "name": "何川",
+      "role_id": "backend_engineer",
+      "role_name": "后端研发工程师",
+      "department": "研发中心 / 平台研发部",
+      "team_id": "team_platform",
+      "manager_id": "M001",
+      "mentor_name": "罗宇",
+      "start_date": "2026-12-29",
+      "location": "北京",
+      "employment_type": "全职",
+      "status": "in_progress"
+    }
+  ],
+  "note": "E1001–E1003 为 2027-01-05 入职的预入职新人；E1004 于 2026-12-29 入职，用于跨天状态与经理/HR 角色场景。"
+}

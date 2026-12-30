@@ -1,0 +1,43 @@
+[
+  {
+    "status": "confirmation_required",
+    "pending_tool": "submit_ticket",
+    "trace": [
+      {
+        "tool": "get_it_readiness",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "create_ticket_draft",
+        "arguments": {
+          "ticket_type": "email_account",
+          "title": "新员工邮箱开通申请",
+          "details": "林晓（E1001，后端研发工程师）入职首周，邮箱账号尚未申请开通（当前状态 not_requested），请 IT 协助开通企业邮箱。"
+        },
+        "ok": true,
+        "rule": "R-DRAFT-TICKET"
+      }
+    ],
+    "reply": ""
+  },
+  {
+    "status": "ok",
+    "pending_tool": null,
+    "trace": [
+      {
+        "tool": "submit_ticket",
+        "arguments": {
+          "ticket_id": "TKT-2005",
+          "confirmation": true
+        },
+        "ok": true,
+        "rule": "R-COMMIT-CONFIRM",
+        "ticket_id": "TKT-2005",
+        "status": "executed"
+      }
+    ],
+    "reply": "已帮你提交邮箱开通工单 ✅\n\n- 查询确认：你的邮箱状态为「未申请」，此前没有相关工单。\n- 已创建并提交工单 **TKT-2005**（新员工邮箱开通申请），现等待 IT 处理。\n- 顺带提醒：你的笔记本申请 TKT-2001 已在处理中；IM 账号也尚未申请，需要的话我可以一并起草工单。"
+  }
+]

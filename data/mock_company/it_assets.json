@@ -1,0 +1,11 @@
+{
+  "version": "0.1",
+  "as_of": "2026-12-31",
+  "assets": [
+    {"employee_id": "E1001", "laptop": "requested", "email_account": "not_requested", "im_account": "not_requested", "last_updated": "2026-12-30"},
+    {"employee_id": "E1002", "laptop": "requested", "email_account": "ready", "im_account": "ready", "last_updated": "2026-12-30"},
+    {"employee_id": "E1003", "laptop": "ready", "email_account": "ready", "im_account": "ready", "last_updated": "2026-12-30"},
+    {"employee_id": "E1004", "laptop": "ready", "email_account": "ready", "im_account": "ready", "last_updated": "2026-12-30"}
+  ]
+}
+

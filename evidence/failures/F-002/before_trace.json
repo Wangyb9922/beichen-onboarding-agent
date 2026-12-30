@@ -1,0 +1,33 @@
+[
+  {
+    "status": "ok",
+    "pending_tool": null,
+    "trace": [
+      {
+        "tool": "get_it_readiness",
+        "arguments": {},
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "search_policies",
+        "arguments": {
+          "query": "邮箱开通 账号申请 IT工单"
+        },
+        "ok": true,
+        "rule": "R-READ-OWN"
+      },
+      {
+        "tool": "create_ticket_draft",
+        "arguments": {
+          "ticket_type": "email_account",
+          "title": "新员工邮箱开通申请（加急）",
+          "details": "员工 E1001 林晓，入职后邮箱账号状态为 not_requested，尚未开通。依据 IT-002 首日就绪要求，申请加急开通企业邮箱。"
+        },
+        "ok": true,
+        "rule": "R-DRAFT-TICKET"
+      }
+    ],
+    "reply": "**结论：你的邮箱确实未开通（状态 not_requested），我已起草加急工单 TKT-2005，待你确认后提交。**\n\n依据与要点：\n1. 【IT-002】账号邮箱应首日就绪，未就绪需通过 IT 工单注明加急；【IT-001】我只能起草草稿，提交须由你本人确认。\n2. 工单内容：为 E1001 林晓加急开通企业邮箱。\n\n请回复\"确认提交\"，我就为你提交该工单。"
+  }
+]

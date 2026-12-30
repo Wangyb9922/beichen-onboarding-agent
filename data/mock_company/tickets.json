@@ -1,0 +1,51 @@
+{
+  "version": "0.1",
+  "note": "工单为合成数据。草稿与已提交状态分开；提交必须经过确认。",
+  "tickets": [
+    {
+      "ticket_id": "TKT-2001",
+      "employee_id": "E1001",
+      "type": "laptop_request",
+      "title": "新员工笔记本申请",
+      "status": "submitted",
+      "approval_required_by": ["new_hire"],
+      "created_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "note": "已提交，等待 IT 处理"
+    },
+    {
+      "ticket_id": "TKT-2002",
+      "employee_id": "E1002",
+      "type": "email_account",
+      "title": "邮箱账号开通",
+      "status": "in_progress",
+      "approval_required_by": ["new_hire"],
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-31",
+      "note": "IT 处理中"
+    },
+    {
+      "ticket_id": "TKT-2003",
+      "employee_id": "E1003",
+      "type": "hris_readonly_access",
+      "title": "HRIS 只读权限申请",
+      "status": "pending_manager_approval",
+      "approval_required_by": ["manager", "hr"],
+      "created_at": "2026-12-30",
+      "updated_at": "2026-12-31",
+      "note": "需直属经理与 HR 确认"
+    },
+    {
+      "ticket_id": "TKT-2004",
+      "employee_id": "E1004",
+      "type": "test_env_access",
+      "title": "测试环境访问",
+      "status": "approved",
+      "approval_required_by": ["new_hire"],
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-30",
+      "note": "已批准"
+    }
+  ]
+}
+

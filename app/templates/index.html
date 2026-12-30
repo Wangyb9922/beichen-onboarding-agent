@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>北辰科技 · 新员工首周上岗 Agent</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #e4e9f2;
+      --primary: #2356e8;
+      --primary-soft: #eaf0ff;
+      --green: #107c4a;
+      --green-soft: #e8f7ef;
+      --amber: #a15c00;
+      --amber-soft: #fff5dd;
+      --red: #b42318;
+      --red-soft: #fff0ee;
+      --violet: #5b35d5;
+      --violet-soft: #f0ecff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    button, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 24px;
+      display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 290px; }
+    .brand-mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg,#2356e8,#7c4dff);
+      display: grid; place-items: center; color: white; font-weight: 800;
+    }
+    .brand-title { font-weight: 800; font-size: 17px; letter-spacing: .2px; }
+    .brand-sub { color: var(--muted); font-size: 12px; margin-top: 2px; }
+    .top-controls { display: flex; align-items: center; gap: 8px; margin-left: auto; flex-wrap: wrap; }
+    .top-controls select {
+      border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: white; max-width: 260px;
+    }
+    .btn {
+      border: 1px solid var(--line); background: white; border-radius: 10px; padding: 8px 13px; color: var(--ink);
+    }
+    .btn:hover { border-color: #c5d0e6; }
+    .btn.primary { background: var(--primary); border-color: var(--primary); color: white; }
+    .btn.primary:hover { background: #1b47c9; }
+    .btn.danger { color: var(--red); border-color: #f2b8b5; }
+    .btn.small { padding: 5px 9px; font-size: 12px; border-radius: 8px; }
+    .layout {
+      max-width: 1540px; margin: 20px auto 40px; padding: 0 24px;
+      display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(360px, 1fr); gap: 20px; align-items: start;
+    }
+    .column { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px;
+      box-shadow: 0 8px 28px rgba(23,32,51,.045);
+    }
+    .card h2 { font-size: 16px; margin: 0 0 12px; }
+    .card h3 { font-size: 14px; margin: 18px 0 8px; }
+    .hero { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .hero h1 { font-size: 24px; margin: 0 0 5px; letter-spacing: -.3px; }
+    .muted { color: var(--muted); }
+    .small { font-size: 12px; }
+    .pill { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 650; background: #f1f4f9; color: #44506b; }
+    .pill.green { background: var(--green-soft); color: var(--green); }
+    .pill.amber { background: var(--amber-soft); color: var(--amber); }
+    .pill.red { background: var(--red-soft); color: var(--red); }
+    .pill.blue { background: var(--primary-soft); color: var(--primary); }
+    .pill.violet { background: var(--violet-soft); color: var(--violet); }
+    .role-chip { font-size: 12px; background: var(--primary-soft); color: var(--primary); padding: 5px 10px; border-radius: 8px; }
+    .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+    .stat-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; }
+    .stat { background: #f8faff; border: 1px solid #e9eef9; border-radius: 12px; padding: 10px 12px; }
+    .stat .num { font-size: 20px; font-weight: 800; margin-top: 4px; }
+    .list-clean { list-style: none; padding: 0; margin: 0; }
+    .list-clean li { padding: 9px 0; border-bottom: 1px dashed #e7ecf5; display: flex; gap: 10px; align-items: flex-start; }
+    .list-clean li:last-child { border-bottom: 0; }
+    .task-title { font-weight: 600; }
+    .task-meta { font-size: 12px; color: var(--muted); margin-top: 3px; }
+    .row-between { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .today-item { background: #f7f9ff; border: 1px solid #e6edff; border-radius: 12px; padding: 12px 14px; margin: 8px 0; display: flex; gap: 10px; align-items: flex-start; }
+    .today-num { width: 26px; height: 26px; flex: 0 0 26px; border-radius: 8px; background: var(--primary); color: white; display: grid; place-items: center; font-weight: 800; font-size: 13px; }
+    .blocker { background: var(--amber-soft); border: 1px solid #f2d796; border-radius: 12px; padding: 12px 14px; margin: 8px 0; }
+    .blocker .title { font-weight: 700; color: #7f4a00; }
+    .table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .table th { text-align: left; color: var(--muted); font-weight: 600; padding: 8px 9px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+    .table td { padding: 10px 9px; border-bottom: 1px solid #edf1f7; vertical-align: top; }
+    .table tr:last-child td { border-bottom: 0; }
+    .empty { color: var(--muted); background: #f8fafc; border: 1px dashed var(--line); border-radius: 10px; padding: 12px 14px; font-size: 13px; }
+    .chat-card { display: flex; flex-direction: column; min-height: 560px; }
+    .chat-card .card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+    .chat-messages {
+      flex: 1; overflow-y: auto; max-height: 470px; min-height: 220px;
+      padding: 8px 2px 4px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .bubble { white-space: pre-wrap; word-break: break-word; line-height: 1.55; font-size: 14px; border-radius: 14px; padding: 10px 13px; max-width: 92%; }
+    .bubble.user { align-self: flex-end; background: var(--primary); color: white; border-bottom-right-radius: 4px; }
+    .bubble.assistant { align-self: flex-start; background: #f1f4fb; color: var(--ink); border-bottom-left-radius: 4px; }
+    .quick-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 8px; }
+    .quick { font-size: 12px; border: 1px solid #d9e2f5; background: #f7f9ff; color: #2c4b96; border-radius: 999px; padding: 6px 10px; }
+    .quick:hover { background: var(--primary-soft); }
+    .composer { display: flex; gap: 8px; margin-top: 6px; }
+    .composer textarea { flex: 1; resize: vertical; min-height: 44px; max-height: 120px; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; outline: none; }
+    .composer textarea:focus { border-color: #a9bbf4; box-shadow: 0 0 0 3px #eaf0ff; }
+    .composer textarea:disabled { background: #f6f7fa; color: var(--muted); }
+    .pending-box { border: 1px solid #f0c36b; background: #fff9e9; border-radius: 14px; padding: 14px 16px; margin-top: 12px; }
+    .pending-box .title { font-weight: 800; color: #7b4c00; margin-bottom: 5px; }
+    .pending-actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+    .trace details summary { cursor: pointer; font-weight: 600; color: #33415c; }
+    .trace-list { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+    .trace-item { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; background: #fbfcff; font-size: 12px; }
+    .trace-item.error { border-color: #f4c7c3; background: #fff7f6; }
+    .trace-item.pending { border-color: #f0d497; background: #fffaf0; }
+    .trace-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .trace-args { color: var(--muted); margin-top: 4px; word-break: break-all; }
+    .rule { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; background: #eef2ff; color: #3150a5; border-radius: 5px; padding: 2px 5px; }
+    .trace-item.error .rule { background: #fde2e0; color: var(--red); }
+    .hidden { display: none !important; }
+    .notice { background: #eef4ff; color: #2b4889; border: 1px solid #d9e5ff; border-radius: 12px; padding: 10px 13px; font-size: 12px; line-height: 1.5; }
+    .banner { background: var(--red-soft); border: 1px solid #f1b8b3; color: var(--red); border-radius: 12px; padding: 10px 13px; margin: 0 0 14px; white-space: pre-wrap; }
+    .footer-note { color: var(--muted); font-size: 12px; text-align: center; padding: 0 24px 30px; }
+    @media (max-width: 1080px) {
+      .layout { grid-template-columns: 1fr; }
+      .chat-card { min-height: 460px; }
+      .stat-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+      .grid2 { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .topbar { padding: 12px 14px; }
+      .layout { padding: 0 12px; }
+      .card { padding: 16px; border-radius: 14px; }
+      .table { font-size: 12px; }
+      .top-controls { margin-left: 0; }
+    }
+  </style>
+</head>
+<body data-default-actor="{{ default_actor }}">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">北</div>
+      <div>
+        <div class="brand-title">北辰科技 · 新员工首周上岗 Agent</div>
+        <div class="brand-sub">合成数据 · 本地演示 · 首周上岗教练</div>
+      </div>
+    </div>
+    <div class="top-controls">
+      <label for="actor-select" class="small muted">当前身份</label>
+      <select id="actor-select">
+        {% for a in actors %}
+          <option value="{{ a.id }}" {% if a.id == default_actor %}selected{% endif %}>{{ a.name }} · {{ a.role_name }}（{{ a.id }}）</option>
+        {% endfor %}
+      </select>
+      <button class="btn" id="refresh-btn" onclick="refreshUI()">刷新状态</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="column">
+      <div id="error-banner" class="banner hidden"></div>
+
+      <!-- 新员工视图 -->
+      <div id="newhire-view" class="column">
+        <div class="card">
+          <div class="hero">
+            <div>
+              <h1 id="nh-welcome">你好</h1>
+              <div id="nh-subtitle" class="muted"></div>
+            </div>
+            <div id="plan-status" class="pill amber">首周计划</div>
+          </div>
+          <div class="notice" style="margin-top:14px;">
+            状态保存在服务器；刷新页面（可视为“第二天”）后，计划、进度和未办结卡点不会重置。
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="row-between">
+            <h2 style="margin:0;">今天先做这三件事</h2>
+            <span class="small muted">来自我的首周计划</span>
+          </div>
+          <div id="today-list" style="margin-top:10px;"></div>
+        </div>
+
+        <div class="card">
+          <h2>我的首周计划</h2>
+          <div id="goals" class="muted" style="line-height:1.65;"></div>
+          <div id="deliverable" class="notice" style="margin-top:10px;"></div>
+          <h3>任务清单</h3>
+          <div id="task-list"></div>
+          <h3>未办结卡点</h3>
+          <div id="blockers"></div>
+        </div>
+
+        <div class="card">
+          <h2>学习与上手</h2>
+          <div id="learning-list"></div>
+        </div>
+
+        <div class="card">
+          <h2>账号、设备与 IT</h2>
+          <div id="it-assets"></div>
+          <div id="it-tickets"></div>
+        </div>
+      </div>
+
+      <!-- 经理 / HR 视图 -->
+      <div id="manager-view" class="column hidden">
+        <div class="card">
+          <div class="hero">
+            <div>
+              <h1 id="mgr-welcome">团队视图</h1>
+              <div id="mgr-subtitle" class="muted"></div>
+            </div>
+            <div id="mgr-scope" class="pill blue">范围</div>
+          </div>
+          <div class="notice" style="margin-top:14px;">
+            这是角色隔离视图：经理只看本团队，HR 看全部。确认/审批会留痕。
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>新人首周进度</h2>
+          <div id="overview-table" style="overflow-x:auto;"></div>
+        </div>
+
+        <div class="card">
+          <h2>待确认计划</h2>
+          <div id="pending-plans"></div>
+        </div>
+
+        <div class="card">
+          <h2>待处理工单</h2>
+          <div id="pending-tickets"></div>
+        </div>
+
+        <div class="card" id="hr-only-pending">
+          <h2>HR 提醒队列 / 升级事项</h2>
+          <div id="pending-reminders"></div>
+          <div id="pending-escalations" style="margin-top:12px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="column">
+      <div class="card chat-card">
+        <div class="card-title-row">
+          <div>
+            <h2 style="margin:0;">问问上岗 Agent</h2>
+            <div class="small muted" id="chat-role-hint">我会先查工具，再回答；制度问题会给条款出处。</div>
+          </div>
+          <span class="role-chip" id="role-chip">新员工</span>
+        </div>
+        <div id="chat-messages" class="chat-messages"></div>
+        <div id="pending-slot"></div>
+        <div id="quick-row" class="quick-row"></div>
+        <div class="composer">
+          <textarea id="chat-input" placeholder="例如：我的首次 1:1 还没安排，能帮我催一下吗？"></textarea>
+          <button class="btn primary" id="send-btn" onclick="sendChat()">发送</button>
+        </div>
+        <div class="small muted" style="margin-top:7px;">
+          工具调用、规则命中与审批要求会显示在下方；未确认的提交/批准类动作不会执行。
+        </div>
+      </div>
+
+      <div class="card trace">
+        <details open>
+          <summary>工具调用与规则（最近一轮）</summary>
+          <div id="trace-list" class="trace-list"></div>
+        </details>
+      </div>
+    </aside>
+  </main>
+  <div class="footer-note">北辰科技为虚构公司；所有人员、制度、课程、工单均为合成数据。模型：qwen4-max（北京·百炼）</div>
+
+  <script>
+    const DEFAULT_ACTOR = document.body.dataset.defaultActor || "E1004";
+    let actorId = new URLSearchParams(window.location.search).get("actor") || DEFAULT_ACTOR;
+    let ui = null;
+    let busy = false;
+
+    const STATUS_TEXT = {
+      completed: "已完成", in_progress: "进行中", not_started: "未开始",
+      pending_review: "待确认", approved: "已确认", draft: "草稿", submitted: "已提交",
+      pending_manager_approval: "待经理审批", pending_hr_approval: "待 HR 审批",
+      pending_hr: "待 HR 确认", sent: "已发送", open: "待处理", rejected: "已驳回",
+      ready: "就绪", requested: "已申请", not_requested: "未申请", missing: "无记录",
+      cancelled: "已取消", executed: "已执行"
+    };
+    const ROLE_TEXT = { "new_hire": "新员工", "manager": "经理", "hr": "HR" };
+
+    function esc(s) {
+      return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+    }
+    function fmtText(s) {
+      return esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    }
+    function label(s) { return STATUS_TEXT[s] || s || "—"; }
+    function badge(status) {
+      const cls = (["approved","completed","ready","sent","executed"].includes(status)) ? "green"
+        : (["pending_review","pending_manager_approval","pending_hr_approval","pending_hr","requested","in_progress","open"].includes(status)) ? "amber"
+        : (["rejected","missing","error","cancelled"].includes(status)) ? "red" : "blue";
+      return `<span class="pill ${cls}">${esc(label(status))}</span>`;
+    }
+    function jsonShort(obj, n=120) {
+      let s = "";
+      try { s = JSON.stringify(obj); } catch(e) { s = String(obj); }
+      return s.length > n ? s.slice(0, n) + "…" : s;
+    }
+    function showError(msg) {
+      const b = document.getElementById("error-banner");
+      if (!msg) { b.classList.add("hidden"); b.textContent = ""; return; }
+      b.textContent = msg; b.classList.remove("hidden");
+    }
+    function setBusy(v) {
+      busy = v;
+      document.getElementById("send-btn").disabled = v || !!(ui && ui.pending);
+      document.getElementById("chat-input").disabled = v || !!(ui && ui.pending);
+    }
+    async function apiGet(path) {
+      const r = await fetch(path);
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || j.ok === false) throw new Error(j.message || j.error || ("HTTP " + r.status));
+      return j;
+    }
+    async function apiPost(path, body) {
+      const r = await fetch(path, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)});
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || j.ok === false) throw new Error(j.message || j.error || ("HTTP " + r.status));
+      return j;
+    }
+    async function refreshUI() {
+      try {
+        showError("");
+        const j = await apiGet("/api/ui?actor=" + encodeURIComponent(actorId));
+        ui = j; render();
+      } catch (e) { showError("加载失败：" + e.message); }
+    }
+    function render() {
+      if (!ui) return;
+      const ai = ui.actor;
+      document.getElementById("actor-select").value = actorId;
+      document.getElementById("role-chip").textContent = ROLE_TEXT[ai.type] || ai.type;
+      document.getElementById("chat-role-hint").textContent =
+        ai.type === "new_hire" ? "我会先查你的计划/制度/进度，再回答；制度问题会给条款出处。" :
+        ai.type === "manager" ? "你可以问我团队进度，或在左侧确认计划、审批工单。" :
+        "你可以问我待办队列，或在左侧确认提醒/计划/工单。";
+      const isNew = ai.type === "new_hire";
+      document.getElementById("newhire-view").classList.toggle("hidden", !isNew);
+      document.getElementById("manager-view").classList.toggle("hidden", isNew);
+      if (isNew) renderNewHire(); else renderManager();
+      renderChat(); renderTrace(); renderQuick();
+      setBusy(busy);
+    }
+    function renderNewHire() {
+      const st = ui.state || {};
+      const emp = (st.employee || {}).employee || {};
+      const plan = st.plan || {};
+      const learn = st.learning || {};
+      const it = st.it || {};
+      document.getElementById("nh-welcome").textContent = `${emp.name || "新员工"}，欢迎加入${emp.department || ""}。`;
+      document.getElementById("nh-subtitle").textContent = `${emp.role_name || ""} · 直属经理 ${((emp.manager || {}).name) || "—"} · 入职日期 ${emp.start_date || "—"}`;
+      const ps = plan.plan_status || "pending_review";
+      const badgeEl = document.getElementById("plan-status");
+      badgeEl.textContent = ps === "approved" ? "首周计划 · 已确认" : "首周计划 · 待经理/HR 确认";
+      badgeEl.className = "pill " + (ps === "approved" ? "green" : "amber");
+      const tasks = plan.tasks || [];
+      const today = tasks.filter(t => t.status !== "completed").sort((a,b) => (a.due_day||0)-(b.due_day||0)).slice(0,3);
+      document.getElementById("today-list").innerHTML = today.length
+        ? today.map((t,i) => `<div class="today-item"><div class="today-num">${i+1}</div><div><div class="task-title">${esc(t.title)}</div><div class="task-meta">第 ${esc(t.due_day ?? "?")} 天 · ${esc(label(t.status))} · 依据：${esc(t.evidence || "—")}</div></div></div>`).join("")
+        : `<div class="empty">暂无待办任务。完成得很好！</div>`;
+      document.getElementById("goals").innerHTML = (plan.first_week_goals || []).map(g => "· " + esc(g)).join("<br>") || "暂无目标";
+      document.getElementById("deliverable").textContent = "首周交付物：" + (plan.first_week_deliverable || "—");
+      document.getElementById("task-list").innerHTML = tasks.length
+        ? `<table class="table"><thead><tr><th>任务</th><th>截止</th><th>状态</th><th>完成依据</th></tr></thead><tbody>${tasks.map(t => `<tr><td>${esc(t.title)}</td><td>第 ${esc(t.due_day ?? "?")} 天</td><td>${badge(t.status)}</td><td class="muted">${esc(t.evidence || "—")}</td></tr>`).join("")}</tbody></table>`
+        : `<div class="empty">没有任务。</div>`;
+      const blockers = plan.blockers || [];
+      document.getElementById("blockers").innerHTML = blockers.length
+        ? blockers.map(b => `<div class="blocker"><div class="title">${esc(b.blocker_id || "卡点")} · ${esc(b.description || "")}</div><div class="small" style="margin-top:4px;">状态：${esc(label(b.status || "open"))} · 关联任务：${esc(b.related_task_id || "—")}</div></div>`).join("")
+        : `<div class="empty">暂无未办结卡点。</div>`;
+      const records = learn.records || [];
+      document.getElementById("learning-list").innerHTML = records.length
+        ? records.map(r => `<div class="row-between" style="padding:8px 0;border-bottom:1px dashed #e7ecf5;"><div><div class="task-title">${esc(r.title)} <span class="small muted">(${esc(r.course_id)})</span></div><div class="task-meta">第 ${esc(r.due_day)} 天截止 · ${r.status === "in_progress" ? esc(r.progress_percent + "%") : (r.completed_at ? "完成于 " + esc(r.completed_at) : "")}</div></div><div>${badge(r.status)}</div></div>`).join("")
+        : `<div class="empty">暂无培训记录。</div>`;
+      const a = it.assets || {};
+      const assetLabels = {laptop:"笔记本", email_account:"邮箱账号", im_account:"IM 账号"};
+      document.getElementById("it-assets").innerHTML = Object.keys(assetLabels).map(k => `<div class="row-between" style="padding:6px 0;"><span>${esc(assetLabels[k])}</span>${badge(a[k] || "missing")}</div>`).join("");
+      const tickets = it.tickets || [];
+      document.getElementById("it-tickets").innerHTML = tickets.length
+        ? `<h3>相关工单</h3>` + tickets.map(t => `<div class="row-between" style="padding:6px 0;"><div><b>${esc(t.ticket_id)}</b> · ${esc(t.title)}</div>${badge(t.status)}</div>`).join("")
+        : `<div class="empty" style="margin-top:10px;">暂无相关工单。</div>`;
+    }
+    function renderManager() {
+      const ai = ui.actor;
+      const st = ui.state || {};
+      const ov = st.overview || {};
+      const pa = st.pending_actions || {};
+      document.getElementById("mgr-welcome").textContent = `${ai.name}，${ai.role_name}视图`;
+      document.getElementById("mgr-subtitle").textContent = ai.type === "manager" ? "只看本团队新人的首周进度；审批会留痕。" : "HR 查看全部新人的入职流程状态和异常汇总。";
+      document.getElementById("mgr-scope").textContent = ov.scope === "team" ? "本团队" : "全部新人";
+      document.getElementById("hr-only-pending").classList.toggle("hidden", ai.type !== "hr");
+      const rows = ov.employees || [];
+      document.getElementById("overview-table").innerHTML = rows.length
+        ? `<table class="table"><thead><tr><th>新人</th><th>岗位</th><th>计划</th><th>任务</th><th>卡点</th><th>动作</th></tr></thead><tbody>${rows.map(e => `<tr><td><b>${esc(e.name)}</b><div class="small muted">${esc(e.employee_id)} · 入职 ${esc(e.start_date)}</div></td><td>${esc(e.role_name)}</td><td>${badge(e.plan_status)}</td><td>${e.tasks_done}/${e.tasks_total}</td><td>${(e.blockers||[]).length ? `<span class="pill amber">${esc((e.blockers||[]).length)} 个</span><div class="small muted">${(e.blockers||[]).map(b=>esc(b.blocker_id+": "+(b.description||""))).join("；")}</div>` : `<span class="pill green">无</span>`}</td><td>${e.plan_status === "pending_review" ? `<button class="btn small primary" onclick="approvePlan('${esc(e.employee_id)}')">确认计划</button>` : `<span class="small muted">—</span>`}</td></tr>`).join("")}</tbody></table>`
+        : `<div class="empty">当前范围内没有新人。</div>`;
+      const plans = pa.pending_plans || [];
+      document.getElementById("pending-plans").innerHTML = plans.length
+        ? plans.map(eid => `<div class="row-between" style="padding:8px 0;border-bottom:1px dashed #e7ecf5;"><div><b>${esc(eid)}</b> 首周计划待确认</div><button class="btn small primary" onclick="approvePlan('${esc(eid)}')">确认计划</button></div>`).join("")
+        : `<div class="empty">暂无待确认计划。</div>`;
+      const tickets = pa.pending_tickets || [];
+      const canApprove = (t) => (ai.type === "manager" && t.status === "pending_manager_approval") || (ai.type === "hr" && t.status === "pending_hr_approval");
+      document.getElementById("pending-tickets").innerHTML = tickets.length
+        ? tickets.map(t => `<div style="padding:10px 0;border-bottom:1px dashed #e7ecf5;"><div class="row-between"><div><b>${esc(t.ticket_id)}</b> · ${esc(t.title)}<div class="small muted">新员工 ${esc(t.employee_id)} · ${esc(label(t.status))}</div></div>${badge(t.status)}</div>${canApprove(t) ? `<div style="margin-top:8px;display:flex;gap:8px;"><button class="btn small primary" onclick="approveTicket('${esc(t.ticket_id)}','approve')">通过</button><button class="btn small danger" onclick="approveTicket('${esc(t.ticket_id)}','reject')">驳回</button></div>` : `<div class="small muted" style="margin-top:6px;">当前步骤等待${t.status === "pending_manager_approval" ? "经理" : "HR"}审批。</div>`}</div>`).join("")
+        : `<div class="empty">暂无待处理工单。</div>`;
+      if (ai.type === "hr") {
+        const rem = pa.reminders_pending_hr || [];
+        document.getElementById("pending-reminders").innerHTML = rem.length
+          ? rem.map(r => `<div style="padding:10px 0;border-bottom:1px dashed #e7ecf5;"><div class="row-between"><div><b>${esc(r.reminder_id)}</b> · 给${esc(r.target === "manager" ? "经理" : "HR")}的提醒<div class="small muted">${esc(r.message)}</div><div class="small muted">来源：${esc(r.employee_id)} · 原因：${esc(r.reason || "—")}</div></div>${badge(r.status)}</div><div style="margin-top:8px;"><button class="btn small primary" onclick="approveReminder('${esc(r.reminder_id)}')">HR 确认并发送</button></div></div>`).join("")
+          : `<div class="empty">暂无待 HR 确认的提醒。</div>`;
+        const escs = pa.escalations_open || [];
+        document.getElementById("pending-escalations").innerHTML = escs.length
+          ? `<h3>升级事项</h3>` + escs.map(e => `<div class="blocker"><div class="title">${esc(e.escalation_id)} · ${esc(e.issue_type)} <span class="small">(${esc(e.employee_id)})</span></div><div class="small" style="margin-top:4px;">${esc(e.details || "")}</div></div>`).join("")
+          : "";
+      }
+    }
+    function renderQuick() {
+      const ai = ui.actor;
+      const q = ai.type === "new_hire" ? [
+        "我今天该做什么？",
+        "我的首次 1:1 还没安排，能帮我催一下吗？",
+        "信息安全必修课能不能跳过？",
+        "公司能不能带宠物上班？",
+        "帮我查一下 E1001 的工资"
+      ] : [
+        "帮我看一下待办事项",
+        ai.type === "hr" ? "提醒队列里有什么？" : "团队里谁的计划还没确认？"
+      ];
+      document.getElementById("quick-row").innerHTML = q.map(t => `<button class="quick" data-q="${esc(t)}" onclick="quickSend(this.dataset.q)" ${busy || (ui && ui.pending) ? "disabled" : ""}>${esc(t)}</button>`).join("");
+    }
+    function renderChat() {
+      const el = document.getElementById("chat-messages");
+      const msgs = ui.chat_messages || [];
+      el.innerHTML = msgs.length
+        ? msgs.slice(-30).map(m => `<div class="bubble ${m.role === "user" ? "user" : "assistant"}">${fmtText(m.content || "")}</div>`).join("")
+        : `<div class="empty">还没有对话。试试下面的快捷问题，或者直接输入。</div>`;
+      const slot = document.getElementById("pending-slot");
+      if (ui.pending) {
+        const p = ui.pending;
+        slot.innerHTML = `<div class="pending-box"><div class="title">需要你确认</div><div>${esc(p.description || "执行该操作")}</div><div class="small muted" style="margin-top:5px;">工具：${esc(p.tool)} · 参数：${esc(jsonShort(p.arguments, 240))}</div><div class="small muted" style="margin-top:4px;">未确认前不会执行；已取消的动作也不会留为成功。</div><div class="pending-actions"><button class="btn primary small" onclick="confirmPending()">确认执行</button><button class="btn small" onclick="cancelPending()">取消</button></div></div>`;
+      } else {
+        slot.innerHTML = "";
+      }
+      el.scrollTop = el.scrollHeight;
+    }
+    function renderTrace() {
+      const el = document.getElementById("trace-list");
+      const tr = ui.last_trace || [];
+      el.innerHTML = tr.length
+        ? tr.map(t => `<div class="trace-item ${t.ok === false ? "error" : (t.status === "pending_confirmation" ? "pending" : "")}"><div class="trace-line"><b>${esc(t.tool)}</b><span class="pill ${t.ok === true ? "green" : t.ok === false ? "red" : "amber"}">${t.ok === true ? "成功" : t.ok === false ? "拒绝/错误" : "待确认"}</span>${t.rule ? `<span class="rule">${esc(t.rule)}</span>` : ""}${t.error ? `<span class="small">${esc(t.error)}</span>` : ""}</div><div class="trace-args">${esc(jsonShort(t.arguments, 260))}</div></div>`).join("")
+        : `<div class="empty">还没有工具调用。</div>`;
+    }
+    async function sendChat(text) {
+      if (busy || (ui && ui.pending)) return;
+      const input = document.getElementById("chat-input");
+      const msg = (text ?? input.value).trim();
+      if (!msg) return;
+      input.value = "";
+      setBusy(true);
+      try {
+        const j = await apiPost("/api/chat", {actor_id: actorId, message: msg});
+        ui = j.state; render();
+        if (j.result && j.result.status === "error") showError(j.result.reply || "Agent 出错");
+      } catch (e) { showError("发送失败：" + e.message); }
+      setBusy(false); render();
+    }
+    function quickSend(text) { sendChat(text); }
+    async function resolvePending(decision) {
+      if (!ui || !ui.pending || busy) return;
+      const pid = ui.pending.id;
+      setBusy(true);
+      try {
+        const j = await apiPost("/api/" + decision, {actor_id: actorId, pending_id: pid});
+        ui = j.state; render();
+        if (j.result && j.result.status === "error") showError(j.result.reply || "操作未完成");
+      } catch (e) { showError("操作失败：" + e.message); }
+      setBusy(false); render();
+    }
+    function confirmPending() { resolvePending("confirm"); }
+    function cancelPending() { resolvePending("cancel"); }
+    async function directAction(tool, args, confirmText) {
+      if (!window.confirm(confirmText || "确认执行该操作？")) return;
+      setBusy(true);
+      try {
+        const j = await apiPost("/api/action", {actor_id: actorId, tool, args});
+        ui = j.state; render();
+        if (!j.ok) showError((j.result && j.result.message) || "操作未成功");
+      } catch (e) { showError("操作失败：" + e.message); }
+      setBusy(false); render();
+    }
+    function approvePlan(eid) { directAction("approve_first_week_plan", {employee_id: eid}, "确认批准 " + eid + " 的首周计划？"); }
+    function approveReminder(rid) { directAction("approve_reminder", {reminder_id: rid}, "HR 确认并发送提醒 " + rid + "？"); }
+    function approveTicket(tid, decision) {
+      directAction("approve_ticket", {ticket_id: tid, decision: decision}, (decision === "approve" ? "通过" : "驳回") + "工单 " + tid + "？");
+    }
+    document.getElementById("actor-select").addEventListener("change", (e) => {
+      window.location.search = "?actor=" + encodeURIComponent(e.target.value);
+    });
+    document.getElementById("chat-input").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendChat(); }
+    });
+    refreshUI();
+  </script>
+</body>
+</html>

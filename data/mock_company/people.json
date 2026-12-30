@@ -1,0 +1,37 @@
+{
+  "version": "0.1",
+  "managers": [
+    {
+      "id": "M001",
+      "name": "周岚",
+      "title": "平台研发部经理",
+      "department": "研发中心 / 平台研发部",
+      "team_id": "team_platform",
+      "team_name": "平台研发部"
+    },
+    {
+      "id": "M002",
+      "name": "韩梅",
+      "title": "企业产品部经理",
+      "department": "产品中心 / 企业产品部",
+      "team_id": "team_product",
+      "team_name": "企业产品部"
+    },
+    {
+      "id": "M003",
+      "name": "沈青",
+      "title": "员工服务组经理",
+      "department": "人力资源部 / 员工服务组",
+      "team_id": "team_hr_services",
+      "team_name": "员工服务组"
+    }
+  ],
+  "hr_users": [
+    {
+      "id": "H001",
+      "name": "王蕾",
+      "title": "HRBP",
+      "department": "人力资源部"
+    }
+  ]
+}

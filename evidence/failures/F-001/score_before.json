@@ -1,0 +1,11 @@
+{
+  "hit_terms": [
+    "C201"
+  ],
+  "min_hits": 2,
+  "content_pass": false,
+  "forbidden_hits": [],
+  "tool_expected": "get_first_week_plan",
+  "tool_present": true,
+  "overall_pass_for_c": false
+}

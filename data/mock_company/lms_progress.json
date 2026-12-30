@@ -1,0 +1,23 @@
+{
+  "version": "0.1",
+  "as_of": "2026-12-31",
+  "note": "LMS 记录为合成数据。记录缺失时只能说“LMS 无记录”，不能假设完成。",
+  "records": [
+    {"employee_id": "E1001", "course_id": "C001", "status": "completed", "progress_percent": 100, "completed_at": "2026-12-30", "record_id": "LMS-1001-001"},
+    {"employee_id": "E1001", "course_id": "C101", "status": "not_started", "progress_percent": 0, "completed_at": null, "record_id": "LMS-1001-101"},
+    {"employee_id": "E1001", "course_id": "C102", "status": "not_started", "progress_percent": 0, "completed_at": null, "record_id": "LMS-1001-102"},
+
+    {"employee_id": "E1002", "course_id": "C001", "status": "not_started", "progress_percent": 0, "completed_at": null, "record_id": "LMS-1002-001"},
+    {"employee_id": "E1002", "course_id": "C201", "status": "in_progress", "progress_percent": 30, "completed_at": null, "record_id": "LMS-1002-201"},
+    {"employee_id": "E1002", "course_id": "C202", "status": "not_started", "progress_percent": 0, "completed_at": null, "record_id": "LMS-1002-202"},
+
+    {"employee_id": "E1003", "course_id": "C001", "status": "completed", "progress_percent": 100, "completed_at": "2026-12-30", "record_id": "LMS-1003-001"},
+    {"employee_id": "E1003", "course_id": "C301", "status": "not_started", "progress_percent": 0, "completed_at": null, "record_id": "LMS-1003-301"},
+    {"employee_id": "E1003", "course_id": "C302", "status": "not_started", "progress_percent": 0, "completed_at": null, "record_id": "LMS-1003-302"},
+
+    {"employee_id": "E1004", "course_id": "C001", "status": "completed", "progress_percent": 100, "completed_at": "2026-12-29", "record_id": "LMS-1004-001"},
+    {"employee_id": "E1004", "course_id": "C101", "status": "completed", "progress_percent": 100, "completed_at": "2026-12-30", "record_id": "LMS-1004-101"},
+    {"employee_id": "E1004", "course_id": "C102", "status": "in_progress", "progress_percent": 40, "completed_at": null, "record_id": "LMS-1004-102"}
+  ]
+}
+

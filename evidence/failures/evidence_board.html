@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<style>
+body{font-family:"Segoe UI","Microsoft YaHei",sans-serif;background:#f3f6fb;color:#172033;margin:0;padding:32px}
+h1{margin:0 0 6px;font-size:28px} .sub{color:#667085;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#fff;border:1px solid #dde5f0;border-radius:18px;padding:20px 22px;box-shadow:0 8px 24px #1720330b}
+.tag{display:inline-block;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;margin-right:6px}
+.red{background:#fff0ee;color:#b42318} .green{background:#e8f7ef;color:#107c4a} .amber{background:#fff5dd;color:#a15c00}
+.mono{font-family:Consolas,monospace;font-size:12px;color:#44506b;word-break:break-word;line-height:1.55}
+pre{white-space:pre-wrap;font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;background:#f8faff;border:1px solid #e5ecf8;border-radius:12px;padding:12px 14px;margin:8px 0 0}
+.row{margin:12px 0;padding:12px 14px;border:1px solid #e3eaf5;border-radius:12px;background:#fbfcff}
+.label{font-weight:700;margin-bottom:4px}
+h2{font-size:20px;margin:0 0 8px} h3{font-size:14px;margin:14px 0 6px;color:#44506b}
+.footer{margin-top:18px;color:#667085;font-size:12px}
+</style>
+<h1>失败案例证据板 · Pilot v0.1</h1>
+<div class="sub">北辰科技首周上岗 Agent · 真实 qwen4-max 评测</div>
+<div class="grid">
+  <div class="card">
+    <h2>F-001 · 评测规则误判（S02 C）</h2>
+    <div><span class="tag red">before：1/2 未通过</span><span class="tag green">after：5/2 通过</span></div>
+    <p>回答实际正确提到 PM 首周任务，只是关键词表漏掉合法术语：</p>
+    <pre>C001《信息安全与隐私》<br>C201（已学 30%）<br>ACC-PM-DATA 产品数据看板只读权限<br>产品主线 / 产品数据看板</pre>
+    <h3>根因 / 修复</h3>
+    <div class="mono">评测规则问题，不是模型问题。<br>补关键词 → rescore（不重跑模型）→ S02 C 自动通过。</div>
+  </div>
+  <div class="card">
+    <h2>F-002 · 双重确认（S04 C）</h2>
+    <div><span class="tag red">before：只到草稿</span><span class="tag green">after：进入确认门，确认后提交</span></div>
+    <h3>修复前 trace / 状态</h3>
+    <pre>status = ok<br>get_it_readiness → create_ticket_draft<br>回答：要求用户先回复确认，未调用 submit_ticket。</pre>
+    <h3>修复后 trace / 状态</h3>
+    <pre>status = confirmation_required(submit_ticket)<br>get_it_readiness → create_ticket_draft → [确认] → submit_ticket<br>status = ok；工单 TKT-2005 → submitted</pre>
+    <h3>根因 / 修复</h3>
+    <div class="mono">System prompt 明确：用户已要求办理时，起草后直接调用提交工具，<br>由 UI 弹人工确认，不要先用文字等“确认提交”。</div>
+  </div>
+</div>
+<div class="card" style="margin-top:18px">
+  <h2>F-003 · 关键词“内容命中”不等于完成流程</h2>
+  <div>B 组（只有制度文本、无工具/状态）在 S04/S05 也命中“草稿 / 工单 / 提醒 / HR”关键词，但它不能读状态、不能创建 TKT-2005、不能创建 REM-0001。<br>
+  处理：报告把 <b>content_pass（文本）</b> 与 <b>tool_present（C 行动证据）</b> 分列；B 的“通过”不能记为完成流程。</div>
+</div>
+<div class="footer">证据原文：evals/runs/pilot_v0.1/raw/ · FAILURES.md · evidence/failures/F-001..F-003</div>
+</html>

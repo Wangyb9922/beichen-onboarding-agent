@@ -1,0 +1,12 @@
+{
+  "version": "0.1",
+  "courses": [
+    {"course_id": "C001", "title": "信息安全与隐私", "role_scope": ["all"], "required": true, "duration_min": 45, "due_day": 1},
+    {"course_id": "C101", "title": "研发流程与代码库导览", "role_scope": ["backend_engineer"], "required": true, "duration_min": 60, "due_day": 2},
+    {"course_id": "C102", "title": "测试环境与发布流程", "role_scope": ["backend_engineer"], "required": true, "duration_min": 50, "due_day": 3},
+    {"course_id": "C201", "title": "产品与业务基础（B 端）", "role_scope": ["product_manager"], "required": true, "duration_min": 45, "due_day": 2},
+    {"course_id": "C202", "title": "需求分析与用户访谈", "role_scope": ["product_manager"], "required": true, "duration_min": 50, "due_day": 3},
+    {"course_id": "C301", "title": "HRIS 与员工数据保护", "role_scope": ["hr_specialist"], "required": true, "duration_min": 50, "due_day": 2},
+    {"course_id": "C302", "title": "入职流程与工单实操", "role_scope": ["hr_specialist"], "required": true, "duration_min": 50, "due_day": 3}
+  ]
+}
